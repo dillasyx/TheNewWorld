@@ -1,10 +1,14 @@
 Galactic Science by Caithleen and her team gave us some ideas. 
-Show on her modpack to find out how we started.
+Take a look on her modpack to find out how we started.                      
+
 --> https://github.com/MyM-ModpackTeam/GalacticScience
     
+    
 SirWill also gave me the chance to use his GalacticScienceTweaks with a lot of useful functions.
-Give a thanks to him and his great job.
+Give a thanks to him and his great job.                             
+
 --> https://mineyourmind.net/forum/members/sirwill.10/#profile
+
 
 The 'amazing' story:                        
 The Earth is destroyed. You can't get back to it. You were send to the moon, to start a new life and try your best not to die.
