@@ -3,7 +3,7 @@ Galactic Science by Caithleen and her team gave us some ideas. Show on her modpa
     
 SirWill also gave me the chance to use his GalacticScienceTweaks with a lot of useful functions.
 Give a thanks to him and his great job.
-    --> https://mineyourmind.net/forum/members/sirwill.10/#profile-post-1587
+    --> https://mineyourmind.net/forum/members/sirwill.10/#profile
 
 The (not) amazing story:                        
 The Earth is destroyed. You can't get back to it. You were send to the moon, to start a new life and try your best not to die.
