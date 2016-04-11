@@ -5,12 +5,14 @@ Version 1.0.2:
 - ADDED: Draconic Evolution
 - ADDED: Brandons Core
 - ADDED: YAMPST
+- ADDED: OpenEye
 - CONFIG-CHANGE:
   > DraconicEvolution
   > ExAstrisRebirth
   > ExNihilo
   > Minechem
   > OpenBlocks
+  > OpenEye
 - SCRIPT-CHANGE:
   > customRecipes
   > minechem
