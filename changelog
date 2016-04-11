@@ -2,10 +2,33 @@ Version 1.0.2:
 
 - new mainmenu
 - changed logo a bit
+- ADDED: Draconic Evolution
+- ADDED: Brandons Core
+- CONFIG-CHANGE:
+  > DraconicEvolution
+  > ExAstrisRebirth
+  > ExNihilo
+  > Minechem
+  > OpenBlocks
+- SCRIPT-CHANGE:
+  > customRecipes
+  > minechem
+  > DraconicEvolution | ADDED
+- OTHERS:
+  > "local" folder |ADDED
+    ° FTBU-Config | ADDED
+    ° FTBL-Config | ADDED
+  > "options.txt" | ADDED
+    ° pre-configured options
+      ' Music & Sounds
+      ' Video Settings
+      ' FOV
+      ' Snooper Settings
+      ' Controls
 
 
 -----------------
-| Version 1.0.1 |
+| INITIAL 1.0.1 |
 -----------------
 
 - Initial Version
