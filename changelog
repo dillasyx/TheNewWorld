@@ -8,7 +8,7 @@ Version 1.0.2:
 - ADDED: OpenEye
 - ADDED: HQM
 - ADDED: Vending Blocks
-- ADDED: ComputerCraft
+- ADDED: ComputerCraft + Addons
 - REMOVED: OpenComputers
 - CONFIG-CHANGE:
   > DraconicEvolution
@@ -22,6 +22,7 @@ Version 1.0.2:
   > minechem
   > DraconicEvolution | ADDED
   > replacedRecipes
+  > ore_dict | ADDED
 - OTHERS:
   > "local" folder | ADDED
     ° FTBU-Config | ADDED
