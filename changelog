@@ -8,6 +8,8 @@ Version 1.0.2:
 - ADDED: OpenEye
 - ADDED: HQM
 - ADDED: Vending Blocks
+- ADDED: ComputerCraft
+- REMOVED: OpenComputers
 - CONFIG-CHANGE:
   > DraconicEvolution
   > ExAstrisRebirth
