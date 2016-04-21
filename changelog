@@ -5,9 +5,11 @@ Version 1.0.2:
 - ADDED: Draconic Evolution
 - ADDED: Brandons Core
 - ADDED: YAMPST
-- ADDED: OpenEye
 - ADDED: HQM
 - ADDED: Vending Blocks
+- ADDED: DragonApi, RotaryCraft, ReactorCraft, ElectriCraft
+- ADDED: AppliedEnergistics2 + Addons
+- ADDED: Buildcraft(all functions disabled!!! just for Reika's mods)
 - ADDED: ComputerCraft + Addons
 - REMOVED: OpenComputers
 - CONFIG-CHANGE:
@@ -16,14 +18,23 @@ Version 1.0.2:
   > ExNihilo
   > Minechem
   > OpenBlocks
-  > OpenEye
+  > Buildcraft
+  > AppliedEnergistics2
+  > Reika's Mods
+  > HQM
 - SCRIPT-CHANGE:
   > customRecipes
   > minechem
   > DraconicEvolution | ADDED
   > replacedRecipes
   > ore_dict | ADDED
+  > reikas | ADDED
 - OTHERS:
+  > New Template (custom map)
+    ° Features:
+      ' you can find bases on the moon
+      ' dungeon-dimension
+      ' a lot more..
   > "local" folder | ADDED
     ° FTBU-Config | ADDED
     ° FTBL-Config | ADDED
@@ -39,6 +50,9 @@ Version 1.0.2:
       ' ExtraPlanets
       ' FastCraft
       ' GalacticScienceTweaks
+      ' Reikas Mods
+      ' Gopher's Perippherals
+      ' HardcoreQuestingMode
 
 
 -----------------
