@@ -5,13 +5,8 @@ Version 1.0.2 ( 70% finished ):
 - ADDED: Draconic Evolution
 - ADDED: Brandons Core
 - ADDED: YAMPST
-- ADDED: ForgeMultipart (new version)
-- ADDED: Wireless Redstone by Chickenbone
-- ADDED: Switches continued
 - ADDED: Vending Blocks
-- ADDED: DragonApi, RotaryCraft, ReactorCraft, ElectriCraft
 - ADDED: AppliedEnergistics2 + ExtraCells2 + AE2 Stuff
-- ADDED: Buildcraft(all functions disabled!!! just for Reika's mods)
 - ADDED: ComputerCraft + Immibis Peripherals + Gopher's Peripherals + MoarPeripherals
 - REMOVED: OpenComputers
 - CONFIG-CHANGE:
@@ -20,9 +15,7 @@ Version 1.0.2 ( 70% finished ):
   > ExNihilo
   > Minechem
   > OpenBlocks
-  > Buildcraft
   > AppliedEnergistics2
-  > Reika's Mods
   > HQM
 - SCRIPT-CHANGE:
   > customRecipes
@@ -30,7 +23,6 @@ Version 1.0.2 ( 70% finished ):
   > DraconicEvolution | ADDED
   > replacedRecipes
   > ore_dict | ADDED
-  > reikas | ADDED
 - OTHERS:
   > New Template (custom map)
     ° Features:
