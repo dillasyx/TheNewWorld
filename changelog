@@ -8,7 +8,12 @@ Version 1.0.2 ( 70% finished ):
 - ADDED: Vending Blocks
 - ADDED: AppliedEnergistics2 + ExtraCells2 + AE2 Stuff
 - ADDED: ComputerCraft + Immibis Peripherals + Gopher's Peripherals + MoarPeripherals
+- ADDED: AgriCraft
+- ADDED: RedstoneArsenal
+- ADDED: SimpleJetpacks
+- ADDED: Psychedelicraft
 - REMOVED: OpenComputers
+- REMOVED: AdvancedGenetics
 - CONFIG-CHANGE:
   > DraconicEvolution
   > ExAstrisRebirth
