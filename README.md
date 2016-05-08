@@ -17,8 +17,6 @@ If you are lucky, you will eventually find a planet to found a new civilisation 
 Have a look on TreeGrowingSimulator, Exnihilo and Minechem for the beginning.
 Galacticraft, MorePlanets and Extraplanets gives you later almost endless room to build your bases and to explore a lot of planets.
 
-For more information have a look on our <a color="aqua" href="https://github.com/nidico100/TheNewWorld">Github</a>. 
-
 This pack contains <a color="aqua" href="http://forum.industrial-craft.net/index.php?page=Thread&threadID=10820">Fastcraft</a>, by Player, enabled by default. Fastcraft enhances Minecraft with increased performance. Bug reports being made directly to Mod Authors should state Fastcraft is enabled.
 
 If you want to stabilize your FPS a bit more or just have more settings, download Optifine:
