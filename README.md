@@ -14,7 +14,7 @@ Galacticraft, MorePlanets and Extraplanets gives you later almost endless room t
 This pack contains <a color="aqua" href="http://forum.industrial-craft.net/index.php?page=Thread&threadID=10820">Fastcraft</a>, by Player, enabled by default. Fastcraft enhances Minecraft with increased performance. Bug reports being made directly to Mod Authors should state Fastcraft is enabled.
 
 If you want to stabilize your FPS a bit more or just have more settings, download Optifine:
-<p><a color="aqua" href="http://optifined.net/download.php?f=OptiFine_1.7.10_L_B6.jar">Low-End Computer</a></p>
+<p><a color="aqua" href="http://adf.ly/404181/optifine.net/adloadx.php?f=OptiFine_1.7.10_L_B6.jar">Low-End Computer</a></p>
 <p><a color="aqua" href="http://optifined.net/download.php?f=OptiFine_1.7.10_HD_D1.jar">Mid-End Computer</a></p>
 <p><a color="aqua" href="http://optifine.net/downloadx?f=OptiFine_1.7.10_HD_U_D4.jar&x=39e0d3abc47302f36aad88cd2bfbd9d2">High-End Computer</a></p>
 
