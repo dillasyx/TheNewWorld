@@ -1,14 +1,8 @@
-Galactic Science by Caithleen and her team gave us some ideas. 
+<a color="aqua" href="https://github.com/MyM-ModpackTeam/GalacticScience">Galactic Science</a> by Caithleen and her team gave us some ideas. 
 Take a look on her modpack to find out how we started.                      
 
---> https://github.com/MyM-ModpackTeam/GalacticScience
-    
-    
-SirWill also gave me the chance to use his GalacticScienceTweaks with a lot of useful functions.
+<a color="aqua" href="https://mineyourmind.net/forum/members/sirwill.10/#profile">SirWill</a> also gave me the chance to use his GalacticScienceTweaks with a lot of useful functions.
 Give a thanks to him and his great job.                             
-
---> https://mineyourmind.net/forum/members/sirwill.10/#profile
-
 
 The 'amazing' story:                        
 It finally happened. The Third World War took place and our beloved green planet is nothing more than a steaming, radioactive orb, in other words: completely unhabitable.
