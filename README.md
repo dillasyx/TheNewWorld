@@ -11,10 +11,18 @@ Give a thanks to him and his great job.
 
 
 The 'amazing' story:                        
-The Earth is destroyed. You can't get back to it. You were send to the moon, to start a new life and try your best not to die.
-You start in a mysterous base built by a famous person with some equipment and now try not to loose your breath and survive.
-TreeGrowingSimulator, ExNihilo and Minechem are great mods to start with. Galacticraft, MorePlanets and Extraplanets gives you
-almost endless room to build your bases.
+It finally happened. The Third World War took place and our beloved green planet is nothing more than a steaming, radioactive orb, in other words: completely unhabitable.
+Somehow you managed to build a rocket, that carried you far enough to crash on the moon. Now you have to leave your home planet behind and explore the Space.
+If you are lucky, you will eventually find a planet to found a new civilisation on. But more important: Try to survive and don't loose your breath. 
+Have a look on TreeGrowingSimulator, Exnihilo and Minechem for the beginning.
+Galacticraft, MorePlanets and Extraplanets gives you later almost endless room to build your bases and to explore a lot of planets.
 
-This pack contains Fastcraft, by Player, enabled by default. Fastcraft enhances Minecraft with increased performance. 
-Bug reports being made directly to Mod Authors should state Fastcraft is enabled.
+For more information have a look on our <a color="aqua" href="https://github.com/nidico100/TheNewWorld">Github</a>. 
+
+This pack contains <a color="aqua" href="http://forum.industrial-craft.net/index.php?page=Thread&threadID=10820">Fastcraft</a>, by Player, enabled by default. Fastcraft enhances Minecraft with increased performance. Bug reports being made directly to Mod Authors should state Fastcraft is enabled.
+
+If you want to stabilize your FPS a bit more or just have more settings, download Optifine:
+<a color="aqua" href="http://optifined.net/download.php?f=OptiFine_1.7.10_L_B6.jar">Low-End Computer</a>
+<a color="aqua" href="http://optifined.net/download.php?f=OptiFine_1.7.10_HD_D1.jar">Mid-End Computer</a>
+<a color="aqua" href="http://optifine.net/downloadx?f=OptiFine_1.7.10_HD_U_D4.jar&x=39e0d3abc47302f36aad88cd2bfbd9d2">High-End Computer</a>
+
