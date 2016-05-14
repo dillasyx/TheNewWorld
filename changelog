@@ -1,4 +1,4 @@
-Version 2.0.1 ( 80% finished ):
+Version 2.0.1 ( 88% finished ):
 
 - new mainmenu
 - changed logo a bit
@@ -12,7 +12,7 @@ Version 2.0.1 ( 80% finished ):
 - ADDED: RedstoneArsenal
 - ADDED: SimpleJetpacks
 - ADDED: Psychedelicraft
-- ADDED: Hardcore Questing Mode (66% FINISHED)
+- ADDED: Hardcore Questing Mode
 - REMOVED: OpenComputers
 - REMOVED: AdvancedGenetics
 - CONFIG-CHANGE:
@@ -22,14 +22,17 @@ Version 2.0.1 ( 80% finished ):
   > Minechem
   > OpenBlocks
   > AppliedEnergistics2
-  > HQM
+  > HQM ( 80% finished )
 - SCRIPT-CHANGE:
   > customRecipes
+  > removedRecipes
+  > planets
   > minechem
   > DraconicEvolution | ADDED
   > replacedRecipes
   > ore_dict | ADDED
   > AgriCraft | ADDED
+  > others | ADDED
 - OTHERS:
   > New Template (custom map)
     ° Features:
