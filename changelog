@@ -1,3 +1,10 @@
+Version numbers: 
+a.b.c
+a = bigger changes, new world needed
+b = mod changes, added or removed
+c = config or script changes
+
+
 Version 2.0.1 ( 88% finished ):
 
 - new mainmenu
