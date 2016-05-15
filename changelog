@@ -5,7 +5,7 @@ b = mod changes, added or removed
 c = config or script changes
 
 
-Version 2.0.1 ( 88% finished ):
+Version 2.0.1:
 
 - new mainmenu
 - changed logo a bit
@@ -29,7 +29,7 @@ Version 2.0.1 ( 88% finished ):
   > Minechem
   > OpenBlocks
   > AppliedEnergistics2
-  > HQM ( 80% finished )
+  > HQM
 - SCRIPT-CHANGE:
   > customRecipes
   > removedRecipes
