@@ -5,6 +5,25 @@ b = mod changes, added or removed
 c = config or script changes
 
 
+Version 2.1.0:
+
+- MOD-CHANGE:
+  > OpenAutomation | REMOVED
+  > AwesomeCore | REMOVED
+  > Portal Gun | ADDED
+  > ItemPhysics | ADDED
+- SCRIPT-CHANGE:
+  > customRecipes
+    ° heat source (glowstone torch instead of coal block)
+  > minechem
+    ° Silicon (EnderIO + Galacticraft into Element) 
+- CONFIG-CHANGE:
+  > Carpenters Block
+    ° Phantom Block under garage doors removed
+- QUEST-CHANGE:
+  > Kapteyn B | CHANGED 
+
+
 Version 2.0.2:
 
 - yampst correct version
