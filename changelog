@@ -9,7 +9,7 @@ Version 2.1.1:
 
 - SCRIPT-CHANGE:
   > customRecipes
-    ° heat source (glowstone torch back to coal block)
+    ° heat source (glowstone torch to glowstone block)
     ° all logs can now produce oil in the crucible
   > ingots | ADDED
     ° only one ingot of a kind left, all ores produce this ingot
