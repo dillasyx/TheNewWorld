@@ -17,6 +17,8 @@ Version 2.1.1:
     ° only one ingot of a kind left, all ores produce this ingot (others are changeable via crafting grid, if you already have some)
 - WORLD-CHANGE:
   > OpenAutomation Blocks removed
+- CONFIG-CHANGE:
+  > EnderIO Alloy Smelter Recipes
 - LAUNCHER-CHANGE:
   > PortalGun Link corrected
   > COFHTeam <> TeamCOFH corrected
