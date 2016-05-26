@@ -12,7 +12,7 @@ Version 2.1.1:
     ° heat source (glowstone torch back to coal block)
     ° all logs can now produce oil in the crucible
   > ingots | ADDED
-    ° only one ingot left, all ores produce this ingot
+    ° only one ingot of a kind left, all ores produce this ingot
 
 
 Version 2.1.0:
