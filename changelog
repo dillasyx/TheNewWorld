@@ -8,6 +8,7 @@ c = config or script changes
 Version 2.1.1:
 
 - SCRIPT-CHANGE:
+  > minechem
   > customRecipes
     ° heat source (glowstone torch to glowstone block)
     ° all logs can now produce oil in the crucible
