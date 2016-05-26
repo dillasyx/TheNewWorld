@@ -12,6 +12,7 @@ Version 2.1.1:
   > customRecipes
     ° heat source (glowstone torch to glowstone block)
     ° all logs can now produce oil in the crucible
+    ° Ender Pearl Dust (PortalGun) new recipe
   > ingots | ADDED
     ° only one ingot of a kind left, all ores produce this ingot (others are changeable via crafting grid, if you already have some)
 - WORLD-CHANGE:
