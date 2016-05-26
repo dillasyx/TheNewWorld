@@ -5,6 +5,16 @@ b = mod changes, added or removed
 c = config or script changes
 
 
+Version 2.1.1:
+
+- SCRIPT-CHANGE:
+  > customRecipes
+    ° heat source (glowstone torch back to coal block)
+    ° all logs can now produce oil in the crucible
+  > ingots | ADDED
+    ° only one ingot left, all ores produce this ingot
+
+
 Version 2.1.0:
 
 - MOD-CHANGE:
