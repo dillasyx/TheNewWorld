@@ -13,6 +13,8 @@ Version 2.1.1:
     ° all logs can now produce oil in the crucible
   > ingots | ADDED
     ° only one ingot of a kind left, all ores produce this ingot
+- WORLD-CHANGE:
+  > OpenAutomation Blocks removed
 
 
 Version 2.1.0:
