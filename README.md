@@ -18,5 +18,5 @@ If you want to stabilize your FPS a bit more or just have more settings, downloa
 <p><a color="aqua" href="http://adf.ly/404181/optifine.net/adloadx.php?f=OptiFine_1.7.10_HD_D1.jar">Mid-End Computer</a></p>
 <p><a color="aqua" href="http://adf.ly/404181/optifine.net/adloadx?f=OptiFine_1.7.10_HD_U_D4.jar">High-End Computer</a></p>
 
-The current Modpack-Version is: 2.1.1
+The current Modpack-Version is: 2.2.0
 
