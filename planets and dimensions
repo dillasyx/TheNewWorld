@@ -1,26 +1,37 @@
+ * = Gas Giant
+** = disabled
+() = currently in testing mode
+Total number of dimensions: 37
+
 <<<<<<Milky Way>>>>>>
 Mercury
 Venus
-Earth
+	- Space Station
+Earth**
 	- Moon
 Mars
 	- Phobos
 	- Deimos
+	- Space Station
 Asteroids
 Ceres
-Jupiter
+Jupiter*
 	- Io
-	- Europa
+	- (Europa)
 	- Ganymede
 	- Callisto
-Saturn
-	- Rhea
+Saturn*
+	- Enceladus
 	- Titan
-Uranus
-Neptune
+Uranus*
+	- Oberon
+Neptune*
+	- Proteus
 	- Triton
 Pluto
-Eris
+Kuiper Belt
+Haumea
+Makemake
 
 <<<<<<Dark Solar System>>>>>>
 Dark Asteroids
@@ -35,6 +46,17 @@ Diona
 
 <<<<<<Kapteyn Solar System>>>>>>
 Kapteyn B
+
+<<<<<<Vega System>>>>>>
+Vega B
+
+<<<<<<aCentauri System>>>>>>
+aCentauri Bb
+
+<<<<<<Barnard's System>>>>>>
+Barnadra C
+Barnarda E
+Barnarda F
 
 <<<<<<Other Dimensions>>>>>>
 The Deep Dark (portal in the base)
