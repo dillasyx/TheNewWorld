@@ -5,17 +5,16 @@ b = mod changes, added or removed
 c = config or script changes
 
 
-Version 2.1.1:
+Version 2.2.0:
 
-- Mods updated (29)
+- MOD-CHANGE:
+  > ExtraPlanets | REMOVED
+  > Yampst | REMOVED
+  > GalaxySpace | ADDED
+  > Architecturecraft | ADDED
+- Mods updated (28)
 - SCRIPT-CHANGE:
-  > minechem
-  > customRecipes
-    ° heat source (glowstone torch to glowstone block)
-    ° all logs can now produce oil in the crucible
-    ° Ender Pearl Dust (PortalGun) new recipe
-  > ingots | ADDED
-    ° only one ingot of a kind left, all ores produce this ingot (others are changeable via crafting grid, if you already have some)
+  > completely
 - WORLD-CHANGE:
   > OpenAutomation Blocks removed
 - CONFIG-CHANGE:
