@@ -7,23 +7,22 @@ Setting up NEI Library...
 Setting up CreativeTab library...
 Found creative tab: agricraft
 Found creative tab: materials
-Found creative tab: buildingBlocks
+Found creative tab: tools
+Found creative tab: misc
 Found creative tab: BigReactors
 Found creative tab: ComputerCraft
 Found creative tab: CarpentersBlocks
-Found creative tab: misc
 Found creative tab: blocksAndItems
 Found creative tab: food
 Found creative tab: toolsAndWeapons
 Found creative tab: EnderIO
-Found creative tab: SpaceItemsTab
-Found creative tab: SpaceBlocksTab
-Found creative tab: SpaceToolsTab
-Found creative tab: SpaceArmorTab
 Found creative tab: extraUtil
 Found creative tab: combat
 Found creative tab: GalacticraftItems
 Found creative tab: GalacticraftBlocks
+Found creative tab: AddonsBlocks
+Found creative tab: AddonsItems
+Found creative tab: AddonsArmor
 Found creative tab: gcewing_lighting:tab
 Found creative tab: hqm
 Found creative tab: decorations
@@ -34,9 +33,10 @@ Found creative tab: MorePlanetsBlocks
 Found creative tab: MorePlanetsItems
 Found creative tab: MorePlanetsTools
 Found creative tab: MorePlanetsArmor
-Found creative tab: OpenAutomation
 Found creative tab: tabOpenBlocks
+Found creative tab: transportation
 Found creative tab: redstonearsenal.creativeTab
+Found creative tab: gcewing_sg:sgcraft
 Found creative tab: solarflux
 Found creative tab: TardisModCraftableTab
 Found creative tab: TardisModTab
@@ -62,13 +62,12 @@ Found creative tab: tabChisel
 Found creative tab: tabMetalChiselBlocks
 Found creative tab: dimStorage
 Found creative tab: tabExAstrisRebirth
-Found creative tab: tools
+Found creative tab: buildingBlocks
 Found creative tab: Extra_Cells
 Found creative tab: malisisdoors
 Found creative tab: Minechem
 Found creative tab: Minechem.buckets
 Found creative tab: Minechem.Elements
-Found creative tab: transportation
 Found creative tab: brewing
 Found creative tab: redstone
 Found creative tab: powersuits
@@ -704,8 +703,8 @@ Loading: Bibliocraft.js
 Loading: AppliedEnergistics2.js
 getFacadeItem called. Returned: appliedenergistics2:item.ItemFacade
 getSubTypes called.
-getNumberOfTypes called. Returned: 4
-override called. Params: appliedenergistics2, item.ItemFacade, 0
+getNumberOfTypes called. Returned: 147
+override called. Params: appliedenergistics2, item.ItemFacade, 95
 Regex match found! appliedenergistics2:item.ItemFacade matches appliedenergistics2:item.ItemFacade.
 Found ItemStack appliedenergistics2:item.ItemFacade. 64xitem.appliedenergistics2.ItemFacade@0
 Loading: Tcon.js

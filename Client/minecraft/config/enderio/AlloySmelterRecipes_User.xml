@@ -26,19 +26,19 @@ ore dictionary.
 -->
 
 <AlloySmelterRecipes>
-	<recipeGroup name="EnderIO">
-		<recipe name="ingotNaquadahAlloy" energyCost="600000">
+  <vanillaFurnaceRecipes>    
+	<exclude>
+		<itemStack oreDictionary="oreCopper" />  
+    </exclude>
+  </vanillaFurnaceRecipes>
+	<recipeGroup name="CopperIngots">
+		<recipe name="oreCopper" energyCost="2000">     
 		<input>
-			<itemStack oreDictionary="naquadah" number="2"/> 
-		</input>      
-		<input>
-			<itemStack oreDictionary="blockiron" number="1"/> 
+			<itemStack oreDictionary="oreCopper" /> 
 		</input>      
 		<output>
-			<itemStack oreDictionary="ingotNaquadahAlloy" number="1" exp="0.5"/>
-			<itemStack oreDictionary="ingotNaquadahAlloy" number="1" exp="0.5" chance="0.1"/>
+			<itemStack modID="exnihilo" itemName="exnihilo.copper_ingot" />
 		</output>
-		</recipe>
 	</recipeGroup>
 </AlloySmelterRecipes>  
 

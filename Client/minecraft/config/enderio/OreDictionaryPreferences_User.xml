@@ -1,5 +1,9 @@
 <!-- 
 Entries in this file take precedence over the values in the core file
  -->
-<OreDictionaryPreferences>
-</OreDictionaryPreferences>
+   <preference oreDictionary="ingotCopper" >
+    <itemStack modID="exnihilo" itemName="exnihilo.copper_ingot" itemMeta="0" />
+  </preference>
+  <preference oreDictionary="ingotTin" >
+    <itemStack modID="exnihilo" itemName="exnihilo.tin_ingot" itemMeta="0" />
+  </preference>
