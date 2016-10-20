@@ -28,6 +28,12 @@ Chemicals.addElement(495,"RtC","Raetacium","Metalloid","Liquid","Stable");
 Chemicals.addElement(256,"SLI","Slindum","Metalloid","Liquid","Stable");
 Chemicals.addElement(693,"GB","GenerikBidium","Metalloid","Liquid","Stable");
 
+//Vanilla Tweak
+Decomposer.removeRecipe(<minecraft:dye:15>);
+Synthesiser.removeRecipe(<minecraft:dye:15>);
+Synthesiser.addRecipe([<minechem:minechemMolecule:25>,<minechem:minechemMolecule:59>],<minecraft:dye:15>,true,10);
+Decomposer.addRecipe(<minecraft:dye:15>,0.75,[[<minechem:minechemMolecule:59>,<minechem:minechemMolecule:25>]]);
+
 //Galacticraft Support
 Chemicals.addMolecule("Dioxygen",180,"Gaseous",[<minechem:minechemElement:8>*2]);
 Synthesiser.removeRecipe(<minechem:minechemMolecule:180>);
@@ -35,21 +41,25 @@ Synthesiser.addRecipe([O*2],<minechem:minechemMolecule:180>,true,1);
 Chemicals.addMolecule("Liquid Oxygen",181,"Liquid",[<minechem:minechemMolecule:180>]);
 Synthesiser.removeRecipe(<minechem:minechemMolecule:181>);
 Synthesiser.addRecipe([O*2],<minechem:minechemMolecule:181>,true,1);
-Decomposer.addRecipe(<minechem:minechemMolecule:180>,0.50,[[O,O],[O]]);
-Decomposer.addRecipe(<minechem:minechemMolecule:181>,0.50,[[<minechem:minechemMolecule:180>,<minechem:minechemMolecule:180>],[<minechem:minechemMolecule:180>]]);
+Decomposer.addRecipe(<minechem:minechemMolecule:180>,0.50,[[O*2],[O]]);
+Decomposer.addRecipe(<minechem:minechemMolecule:181>,0.50,[[<minechem:minechemMolecule:180>*2],[<minechem:minechemMolecule:180>]]);
 mods.thermalexpansion.Transposer.addExtractRecipe(10,<minechem:minechemMolecule:181>,<liquid:liquidoxygen>*1,<minechem:minechemElement>,1);
 mods.thermalexpansion.Transposer.addFillRecipe(20,<minechem:minechemElement>,<minechem:minechemMolecule:181>, <liquid:liquidoxygen>*1);
 Chemicals.addMolecule("Methane",184,"Gaseous",[<minechem:minechemElement:6>,<minechem:minechemElement:1>*4]);
 mods.thermalexpansion.Transposer.addExtractRecipe(1600,<minechem:minechemMolecule:184>,<liquid:methane>*125,<minechem:minechemElement>);
 mods.thermalexpansion.Transposer.addFillRecipe(1600,<minechem:minechemElement>,<minechem:minechemMolecule:184>,<liquid:methane>*125);
 Decomposer.addRecipe(<MorePlanet:kapteyn-b_item:1>,1.00,[[U*16]]);
-Decomposer.addRecipe(<GalacticraftCore:item.basicItem:2>,1.00,[[Si*16]]);
-Decomposer.addRecipe(<EnderIO:itemMaterial>,1.00,[[Si*16]]);
-Synthesiser.addRecipe([Si*16],<GalacticraftCore:item.basicItem:2>,true,300);
-Synthesiser.addRecipe([Si*16],<EnderIO:itemMaterial>,true,300);
+Decomposer.addRecipe(<GalacticraftCore:item.basicItem:2>,1.00,[[Si]]);
+Decomposer.addRecipe(<EnderIO:itemMaterial>,1.00,[[Si]]);
+Synthesiser.addRecipe([Si],<GalacticraftCore:item.basicItem:2>,true,100);
+Synthesiser.addRecipe([Si],<EnderIO:itemMaterial>,true,100);
+Chemicals.addMolecule("Picolic Acid",183,"Solid",[C*6,H*5,N,O*2]);
+Decomposer.addRecipe(<MorePlanet:fronos_flower:7>,1.00,[[<minechem:minechemMolecule:82>,<minechem:minechemMolecule:1>*2]]);
+Decomposer.addRecipe(<MorePlanet:fronos_flower:4>,1.00,[[<minechem:minechemMolecule:1>*2,<minechem:minechemMolecule:183>]]);
 
 //Minefactory Reloaded Support
 Synthesiser.addRecipe([<minechem:minechemMolecule:30>],<MineFactoryReloaded:rubber.raw>*4,true,100);
+Decomposer.addRecipe(<MineFactoryReloaded:rubber.raw>,0.80,[[<minechem:minechemMolecule:30>*4]]);
 Synthesiser.addRecipe([<minechem:minechemMolecule:30>,<minechem:minechemMolecule>],<MineFactoryReloaded:rubberwood.sapling>,true,100);
 
 //Psychedelicraft Support
@@ -66,6 +76,13 @@ Decomposer.addRecipe(<psychedelicraft:coffeaCherries>,1.00,[[<minechem:minechemM
 Decomposer.addRecipe(<psychedelicraft:coffeeBeans>,1.00,[[<minechem:minechemMolecule:185>],[<minechem:minechemMolecule:185>,<minechem:minechemMolecule:185>]]);
 Decomposer.addRecipe(<psychedelicraft:peyote>,1.00,[[<minechem:minechemMolecule:46>]]);
 Decomposer.addRecipe(<psychedelicraft:driedPeyote>,1.00,[[<minechem:minechemMolecule:46>],[<minechem:minechemMolecule:46>,<minechem:minechemMolecule:46>]]);
+Decomposer.addRecipe(<psychedelicraft:brownMagicMushrooms>,1.00,[[<minechem:minechemMolecule:35>*2],[<minechem:minechemMolecule:35>]]);
+Decomposer.addRecipe(<psychedelicraft:redMagicMushrooms>,1.00,[[<minechem:minechemMolecule:67>*2],[<minechem:minechemMolecule:67>]]);
+
+//Greg's support
+Decomposer.removeRecipe(<GregsLighting:calciumCarbide>);
+Synthesiser.addRecipe([C*2,<minechem:minechemElement:20>],<GregsLighting:calciumCarbide>,true,15);
+Decomposer.addRecipe(<GregsLighting:calciumCarbide>,1.00,[[<minechem:minechemElement:20>,C*2]]);
 
 //Math
 // MyM = 2 enderpeals

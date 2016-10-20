@@ -1,9 +1,27 @@
+import mods.mfr.MiningLaser;
+
 // ================================================================================
 // Ex Nihilo
 
-mods.exnihilo.Crucible.addHeatSource(<GalacticraftCore:tile.glowstoneTorch>, 0.1);
+mods.exnihilo.Crucible.addHeatSource(<minecraft:glowstone>, 0.1);
 
 mods.exnihilo.Crucible.addRecipe(<minecraft:log>, <liquid:oil> * 50);
+mods.exnihilo.Crucible.addRecipe(<minecraft:log:1>, <liquid:oil> * 50);
+mods.exnihilo.Crucible.addRecipe(<minecraft:log:2>, <liquid:oil> * 50);
+mods.exnihilo.Crucible.addRecipe(<minecraft:log:3>, <liquid:oil> * 50);
+mods.exnihilo.Crucible.addRecipe(<minecraft:log2>, <liquid:oil> * 50);
+mods.exnihilo.Crucible.addRecipe(<minecraft:log2:1>, <liquid:oil> * 50);
+mods.exnihilo.Crucible.addRecipe(<MineFactoryReloaded:rubberwood.log>, <liquid:oil> * 50);
+mods.exnihilo.Crucible.addRecipe(<MineFactoryReloaded:rubberwood.log:1>, <liquid:oil> * 50);
+mods.exnihilo.Crucible.addRecipe(<MorePlanet:nibiru_log>, <liquid:oil> * 50);
+mods.exnihilo.Crucible.addRecipe(<MorePlanet:nibiru_log:1>, <liquid:oil> * 50);
+mods.exnihilo.Crucible.addRecipe(<MorePlanet:crystal_log>, <liquid:oil> * 50);
+mods.exnihilo.Crucible.addRecipe(<MorePlanet:fronos_log>, <liquid:oil> * 50);
+mods.exnihilo.Crucible.addRecipe(<MorePlanet:fronos_log:1>, <liquid:oil> * 50);
+mods.exnihilo.Crucible.addRecipe(<MorePlanet:europa_log>, <liquid:oil> * 50);
+mods.exnihilo.Crucible.addRecipe(<MorePlanet:alien_log>, <liquid:oil> * 50);
+mods.exnihilo.Crucible.addRecipe(<psychedelicraft:psycheLog>, <liquid:oil> * 50);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:barnardaClog>, <liquid:oil> * 50);
 
 mods.exnihilo.Crucible.addRecipe(<GalacticraftCore:tile.moonBlock:3>, <liquid:lava> * 100);
 mods.exnihilo.Crucible.addRecipe(<GalacticraftCore:tile.moonBlock:4>, <liquid:lava> * 100);
@@ -73,6 +91,9 @@ recipes.addShaped(<powersuits:tile.tinkerTable>,
 	[[null, <minecraft:emerald>, null],
 	[<EnderIO:itemAlloy>, <EnderIO:itemBasicCapacitor>, <EnderIO:itemAlloy>],
 	[null, <EnderIO:itemMachinePart>, null]]);
+	
+// ================================================================================
+// MineFactory Reloaded
 
 // ================================================================================
 // SG Craft
@@ -134,6 +155,22 @@ recipes.addShaped(<minecraft:waterlily>,[[null, <minecraft:string>, null],
 recipes.addShaped(<minecraft:obsidian>,
  [[<EnderIO:itemPowderIngot:7>, <EnderIO:itemPowderIngot:7>],
   [<EnderIO:itemPowderIngot:7>, <EnderIO:itemPowderIngot:7>]]);
+
+mods.thermalexpansion.Furnace.removeRecipe(<minecraft:ender_pearl>);  
+furnace.remove(<PortalGun:EnderPearlDust>);
+
+recipes.addShapeless(<PortalGun:EnderPearlDust> * 1, [<EnderIO:itemPowderIngot:5>, <minecraft:water_bucket>]);
+recipes.addShaped(<PortalGun:EnderPearlDust> * 8, [[<EnderIO:itemPowderIngot:5>, <EnderIO:itemPowderIngot:5>, <EnderIO:itemPowderIngot:5>],
+ [<EnderIO:itemPowderIngot:5>, <minecraft:water_bucket>, <EnderIO:itemPowderIngot:5>],
+ [<EnderIO:itemPowderIngot:5>, <EnderIO:itemPowderIngot:5>, <EnderIO:itemPowderIngot:5>]]);
+// ================================================================================
+// Galaxy Space and More Planets
+
+recipes.addShapeless(<GalaxySpace:item.SchematicTier4> * 1, [<MorePlanet:tier_4_rocket_schematic:1>]);
+recipes.addShapeless(<GalaxySpace:item.SchematicTier5> * 1, [<MorePlanet:tier_5_rocket_schematic:1>]);
+recipes.addShapeless(<GalaxySpace:item.SchematicTier6> * 1, [<MorePlanet:tier_6_rocket_schematic:1>]);
+recipes.addShapeless(<GalaxySpace:item.SchematicTier7> * 1, [<MorePlanet:tier_7_rocket_schematic:1>]);
+recipes.addShapeless(<GalaxySpace:item.SchematicTier8> * 1, [<MorePlanet:tier_8_rocket_schematic:1>]);
 
 // ================================================================================
 

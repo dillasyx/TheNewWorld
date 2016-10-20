@@ -1,111 +1,75 @@
 // ================================================================================
 // MERCURY
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.mercury>, <exnihilo:spores>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.mercury>, <minecraft:glowstone_dust>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.mercury>, <minecraft:dye:15>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.mercury>, <minecraft:bone>, 9);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.mercury>, <minecraft:flint>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.mercury>, <minecraft:redstone>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.mercury>, <minecraft:gunpowder>, 20);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:mercuryblocks>, <exnihilo:spores>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:mercuryblocks>, <minecraft:glowstone_dust>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:mercuryblocks>, <minecraft:dye:15>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:mercuryblocks>, <minecraft:bone>, 9);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:mercuryblocks>, <minecraft:flint>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:mercuryblocks>, <minecraft:redstone>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:mercuryblocks>, <minecraft:gunpowder>, 20);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.mercury:1>, <minecraft:blaze_rod>, 80);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.mercury:1>, <exnihilo:stone>, 1);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.mercury:1>, <exnihilo:seed_sugar_cane>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.mercury:1>, <exnihilo:seed_grass>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.mercury:1>, <exnihilo:seed_cactus>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.mercury:1>, <minecraft:wheat_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.mercury:1>, <exnihilo:seed_oak>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.mercury:1>, <minecraft:melon_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.mercury:1>, <minecraft:pumpkin_seeds>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.mercury:1>, <minecraft:carrot>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.mercury:1>, <minecraft:potato>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:mercuryblocks:1>, <minecraft:blaze_rod>, 80);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:mercuryblocks:1>, <exnihilo:stone>, 1);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:mercuryblocks:1>, <exnihilo:seed_sugar_cane>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:mercuryblocks:1>, <exnihilo:seed_grass>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:mercuryblocks:1>, <exnihilo:seed_cactus>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:mercuryblocks:1>, <minecraft:wheat_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:mercuryblocks:1>, <exnihilo:seed_oak>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:mercuryblocks:1>, <minecraft:melon_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:mercuryblocks:1>, <minecraft:pumpkin_seeds>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:mercuryblocks:1>, <minecraft:carrot>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:mercuryblocks:1>, <minecraft:potato>, 75);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.mercury:2>, <minecraft:clay_ball>, 10);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.mercury:2>, <minecraft:dye:4>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.mercury:2>, <GalacticraftCore:tile.fallenMeteor>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.mercury:2>, <minecraft:ice>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.mercury:2>, <GalacticraftCore:item.basicItem:2>,30);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.mercury:2>, <exnihilo:exnihilo.copper_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.mercury:2>, <exnihilo:exnihilo.tin_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.mercury:2>, <exnihilo:exnihilo.iron_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.mercury:2>, <ExtraPlanets:tile.mercury:6>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:mercuryblocks:2>, <minecraft:clay_ball>, 10);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:mercuryblocks:2>, <minecraft:dye:4>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:mercuryblocks:2>, <GalacticraftCore:tile.fallenMeteor>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:mercuryblocks:2>, <minecraft:ice>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:mercuryblocks:2>, <GalacticraftCore:item.basicItem:2>,30);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:mercuryblocks:2>, <exnihilo:exnihilo.copper_broken>, 15);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:mercuryblocks:2>, <exnihilo:exnihilo.tin_broken>, 15);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:mercuryblocks:2>, <exnihilo:exnihilo.iron_broken>, 15);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:mercuryGravel>, <minecraft:diamond>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:mercuryGravel>, <minecraft:emerald>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:mercuryGravel>, <minecraft:flint>, 4);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:mercuryGravel>, <exnihilo:exnihilo.tin_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:mercuryGravel>, <exnihilo:exnihilo.iron_broken>, 5);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:mercuryGravel>, <exnihilo:exnihilo.copper_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:mercuryGravel>, <exnihilo:exnihilo.gold_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:mercuryGravel>, <exnihilo:exnihilo.aluminum_broken>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:mercuryGravel>, <exnihilo:exnihilo.lead_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:mercuryGravel>, <minecraft:coal>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:mercuryGravel>, <minecraft:dye:4>, 20);
-
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:mercuryGravel>, <minecraft:sand>, 1, 0);
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:tile.mercury:2>, <ExtraPlanets:mercuryGravel>, 1, 0);
-
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.mercury>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.mercury:1>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.mercury:2>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:mercuryblocks>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:mercuryblocks:1>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:mercuryblocks:2>, <liquid:lava> * 100);
 
 // ================================================================================
 // VENUS
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.venus>, <exnihilo:spores>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.venus>, <minecraft:glowstone_dust>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.venus>, <minecraft:dye:15>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.venus>, <minecraft:bone>, 9);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.venus>, <minecraft:flint>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.venus>, <minecraft:redstone>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.venus>, <minecraft:gunpowder>, 20);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:venusblocks>, <exnihilo:spores>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:venusblocks>, <minecraft:glowstone_dust>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:venusblocks>, <minecraft:dye:15>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:venusblocks>, <minecraft:bone>, 9);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:venusblocks>, <minecraft:flint>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:venusblocks>, <minecraft:redstone>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:venusblocks>, <minecraft:gunpowder>, 20);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.venus:1>, <minecraft:blaze_rod>, 80);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.venus:1>, <exnihilo:stone>, 1);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.venus:1>, <exnihilo:seed_sugar_cane>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.venus:1>, <exnihilo:seed_grass>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.venus:1>, <exnihilo:seed_cactus>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.venus:1>, <minecraft:wheat_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.venus:1>, <exnihilo:seed_oak>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.venus:1>, <minecraft:melon_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.venus:1>, <minecraft:pumpkin_seeds>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.venus:1>, <minecraft:carrot>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.venus:1>, <minecraft:potato>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:venusblocks:1>, <minecraft:blaze_rod>, 80);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:venusblocks:1>, <exnihilo:stone>, 1);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:venusblocks:1>, <exnihilo:seed_sugar_cane>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:venusblocks:1>, <exnihilo:seed_grass>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:venusblocks:1>, <exnihilo:seed_cactus>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:venusblocks:1>, <minecraft:wheat_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:venusblocks:1>, <exnihilo:seed_oak>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:venusblocks:1>, <minecraft:melon_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:venusblocks:1>, <minecraft:pumpkin_seeds>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:venusblocks:1>, <minecraft:carrot>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:venusblocks:1>, <minecraft:potato>, 75);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.venus:2>, <minecraft:clay_ball>, 10);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.venus:2>, <minecraft:dye:4>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.venus:2>, <GalacticraftCore:tile.fallenMeteor>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.venus:2>, <minecraft:ice>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.venus:2>, <GalacticraftCore:item.basicItem:2>, 30);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.venus:2>, <exnihilo:exnihilo.copper_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.venus:2>, <exnihilo:exnihilo.tin_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.venus:2>, <exnihilo:exnihilo.iron_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.venus:2>, <ExtraPlanets:tile.venus:6>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:venusblocks:2>, <minecraft:clay_ball>, 10);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:venusblocks:2>, <minecraft:dye:4>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:venusblocks:2>, <GalacticraftCore:tile.fallenMeteor>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:venusblocks:2>, <minecraft:ice>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:venusblocks:2>, <GalacticraftCore:item.basicItem:2>, 30);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:venusblocks:2>, <exnihilo:exnihilo.copper_broken>, 15);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:venusblocks:2>, <exnihilo:exnihilo.tin_broken>, 15);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:venusblocks:2>, <exnihilo:exnihilo.iron_broken>, 15);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:venusblocks:2>, <MorePlanet:venus_redstone_ore>, 100);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:venusGravel>, <minecraft:diamond>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:venusGravel>, <minecraft:emerald>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:venusGravel>, <minecraft:flint>, 4);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:venusGravel>, <exnihilo:exnihilo.tin_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:venusGravel>, <exnihilo:exnihilo.iron_broken>, 5);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:venusGravel>, <exnihilo:exnihilo.copper_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:venusGravel>, <exnihilo:exnihilo.gold_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:venusGravel>, <exnihilo:exnihilo.aluminum_broken>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:venusGravel>, <exnihilo:exnihilo.lead_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:venusGravel>, <minecraft:coal>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:venusGravel>, <minecraft:dye:4>, 20);
-
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:volcanicRock>, <minecraft:gunpowder>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:volcanicRock>, <minecraft:coal>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:volcanicRock>, <EnderIO:itemPowderIngot:7>, 20);
-
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:venusGravel>, <minecraft:sand>, 1, 0);
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:tile.venus:2>, <ExtraPlanets:venusGravel>, 1, 0);
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:volcanicRock>, <minecraft:coal_block>, 0.125, 0.250);
-
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.venus>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.venus:1>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.venus:2>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:venusblocks>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:venusblocks:1>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:venusblocks:2>, <liquid:lava> * 100);
 
 // ================================================================================
 // MARS
@@ -149,765 +113,596 @@ mods.exnihilo.Crucible.addRecipe(<GalacticraftMars:tile.mars:9>, <liquid:lava> *
 // ================================================================================
 // PHOBOS
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.phobos>, <exnihilo:spores>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.phobos>, <minecraft:glowstone_dust>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.phobos>, <minecraft:dye:15>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.phobos>, <minecraft:bone>, 9);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.phobos>, <minecraft:flint>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.phobos>, <minecraft:redstone>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.phobos>, <minecraft:gunpowder>, 20);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:phobosblocks>, <exnihilo:spores>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:phobosblocks>, <minecraft:glowstone_dust>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:phobosblocks>, <minecraft:dye:15>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:phobosblocks>, <minecraft:bone>, 9);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:phobosblocks>, <minecraft:flint>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:phobosblocks>, <minecraft:redstone>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:phobosblocks>, <minecraft:gunpowder>, 20);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.phobos:1>, <minecraft:blaze_rod>, 80);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.phobos:1>, <exnihilo:stone>, 1);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.phobos:1>, <exnihilo:seed_sugar_cane>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.phobos:1>, <exnihilo:seed_grass>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.phobos:1>, <exnihilo:seed_cactus>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.phobos:1>, <minecraft:wheat_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.phobos:1>, <exnihilo:seed_oak>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.phobos:1>, <minecraft:melon_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.phobos:1>, <minecraft:pumpkin_seeds>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.phobos:1>, <minecraft:carrot>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.phobos:1>, <minecraft:potato>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:phobosblocks:1>, <minecraft:blaze_rod>, 80);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:phobosblocks:1>, <exnihilo:stone>, 1);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:phobosblocks:1>, <exnihilo:seed_sugar_cane>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:phobosblocks:1>, <exnihilo:seed_grass>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:phobosblocks:1>, <exnihilo:seed_cactus>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:phobosblocks:1>, <minecraft:wheat_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:phobosblocks:1>, <exnihilo:seed_oak>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:phobosblocks:1>, <minecraft:melon_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:phobosblocks:1>, <minecraft:pumpkin_seeds>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:phobosblocks:1>, <minecraft:carrot>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:phobosblocks:1>, <minecraft:potato>, 75);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.phobos:2>, <minecraft:clay_ball>, 10);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.phobos:2>, <minecraft:dye:4>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.phobos:2>, <GalacticraftCore:tile.fallenMeteor>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.phobos:2>, <minecraft:ice>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.phobos:2>, <GalacticraftCore:item.basicItem:2>,30);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.phobos:2>, <exnihilo:exnihilo.copper_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.phobos:2>, <exnihilo:exnihilo.tin_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.phobos:2>, <exnihilo:exnihilo.iron_broken>, 15);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:phobosblocks:2>, <minecraft:clay_ball>, 10);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:phobosblocks:2>, <minecraft:dye:4>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:phobosblocks:2>, <GalacticraftCore:tile.fallenMeteor>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:phobosblocks:2>, <minecraft:ice>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:phobosblocks:2>, <GalacticraftCore:item.basicItem:2>,30);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:phobosblocks:2>, <exnihilo:exnihilo.copper_broken>, 15);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:phobosblocks:2>, <exnihilo:exnihilo.tin_broken>, 15);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:phobosblocks:2>, <exnihilo:exnihilo.iron_broken>, 15);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:phobosGravel>, <minecraft:diamond>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:phobosGravel>, <minecraft:emerald>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:phobosGravel>, <minecraft:flint>, 4);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:phobosGravel>, <exnihilo:exnihilo.tin_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:phobosGravel>, <exnihilo:exnihilo.iron_broken>, 5);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:phobosGravel>, <exnihilo:exnihilo.copper_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:phobosGravel>, <exnihilo:exnihilo.gold_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:phobosGravel>, <exnihilo:exnihilo.aluminum_broken>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:phobosGravel>, <exnihilo:exnihilo.lead_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:phobosGravel>, <minecraft:coal>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:phobosGravel>, <minecraft:dye:4>, 20);
-
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:phobosGravel>, <minecraft:sand>, 1, 0);
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:tile.phobos:2>, <ExtraPlanets:phobosGravel>, 1, 0);
-
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.phobos>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.phobos:1>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.phobos:2>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:phobosblocks>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:phobosblocks:1>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:phobosblocks:2>, <liquid:lava> * 100);
 
 // ================================================================================
 // DEIMOS
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.deimos>, <exnihilo:spores>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.deimos>, <minecraft:glowstone_dust>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.deimos>, <minecraft:dye:15>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.deimos>, <minecraft:bone>, 9);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.deimos>, <minecraft:flint>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.deimos>, <minecraft:redstone>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.deimos>, <minecraft:gunpowder>, 20);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:deimosblocks>, <exnihilo:spores>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:deimosblocks>, <minecraft:glowstone_dust>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:deimosblocks>, <minecraft:dye:15>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:deimosblocks>, <minecraft:bone>, 9);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:deimosblocks>, <minecraft:flint>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:deimosblocks>, <minecraft:redstone>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:deimosblocks>, <minecraft:gunpowder>, 20);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.deimos:1>, <minecraft:blaze_rod>, 80);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.deimos:1>, <exnihilo:stone>, 1);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.deimos:1>, <exnihilo:seed_sugar_cane>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.deimos:1>, <exnihilo:seed_grass>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.deimos:1>, <exnihilo:seed_cactus>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.deimos:1>, <minecraft:wheat_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.deimos:1>, <exnihilo:seed_oak>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.deimos:1>, <minecraft:melon_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.deimos:1>, <minecraft:pumpkin_seeds>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.deimos:1>, <minecraft:carrot>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.deimos:1>, <minecraft:potato>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:deimosblocks:1>, <minecraft:blaze_rod>, 80);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:deimosblocks:1>, <exnihilo:stone>, 1);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:deimosblocks:1>, <exnihilo:seed_sugar_cane>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:deimosblocks:1>, <exnihilo:seed_grass>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:deimosblocks:1>, <exnihilo:seed_cactus>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:deimosblocks:1>, <minecraft:wheat_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:deimosblocks:1>, <exnihilo:seed_oak>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:deimosblocks:1>, <minecraft:melon_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:deimosblocks:1>, <minecraft:pumpkin_seeds>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:deimosblocks:1>, <minecraft:carrot>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:deimosblocks:1>, <minecraft:potato>, 75);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.deimos:2>, <minecraft:clay_ball>, 10);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.deimos:2>, <minecraft:dye:4>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.deimos:2>, <GalacticraftCore:tile.fallenMeteor>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.deimos:2>, <minecraft:ice>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.deimos:2>, <GalacticraftCore:item.basicItem:2>,30);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.deimos:2>, <exnihilo:exnihilo.copper_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.deimos:2>, <exnihilo:exnihilo.tin_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.deimos:2>, <exnihilo:exnihilo.iron_broken>, 15);
-
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:deimosGravel>, <minecraft:diamond>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:deimosGravel>, <minecraft:emerald>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:deimosGravel>, <minecraft:flint>, 4);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:deimosGravel>, <exnihilo:exnihilo.tin_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:deimosGravel>, <exnihilo:exnihilo.iron_broken>, 5);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:deimosGravel>, <exnihilo:exnihilo.copper_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:deimosGravel>, <exnihilo:exnihilo.gold_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:deimosGravel>, <exnihilo:exnihilo.aluminum_broken>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:deimosGravel>, <exnihilo:exnihilo.lead_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:deimosGravel>, <minecraft:coal>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:deimosGravel>, <minecraft:dye:4>, 20);
-
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:deimosGravel>, <minecraft:sand>, 1, 0);
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:tile.deimos:2>, <ExtraPlanets:deimosGravel>, 1, 0);
-
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.deimos>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.deimos:1>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.deimos:2>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:deimosblocks>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:deimosblocks:1>, <liquid:lava> * 100);
 
 // ================================================================================
 // CERES
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ceres>, <exnihilo:spores>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ceres>, <minecraft:glowstone_dust>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ceres>, <minecraft:dye:15>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ceres>, <minecraft:bone>, 9);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ceres>, <minecraft:flint>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ceres>, <minecraft:redstone>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ceres>, <minecraft:gunpowder>, 20);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ceresblocks>, <exnihilo:spores>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ceresblocks>, <minecraft:glowstone_dust>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ceresblocks>, <minecraft:dye:15>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ceresblocks>, <minecraft:bone>, 9);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ceresblocks>, <minecraft:flint>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ceresblocks>, <minecraft:redstone>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ceresblocks>, <minecraft:gunpowder>, 20);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ceres:1>, <minecraft:blaze_rod>, 80);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ceres:1>, <exnihilo:stone>, 1);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ceres:1>, <exnihilo:seed_sugar_cane>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ceres:1>, <exnihilo:seed_grass>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ceres:1>, <exnihilo:seed_cactus>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ceres:1>, <minecraft:wheat_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ceres:1>, <exnihilo:seed_oak>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ceres:1>, <minecraft:melon_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ceres:1>, <minecraft:pumpkin_seeds>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ceres:1>, <minecraft:carrot>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ceres:1>, <minecraft:potato>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ceresblocks:1>, <minecraft:blaze_rod>, 80);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ceresblocks:1>, <exnihilo:stone>, 1);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ceresblocks:1>, <exnihilo:seed_sugar_cane>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ceresblocks:1>, <exnihilo:seed_grass>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ceresblocks:1>, <exnihilo:seed_cactus>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ceresblocks:1>, <minecraft:wheat_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ceresblocks:1>, <exnihilo:seed_oak>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ceresblocks:1>, <minecraft:melon_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ceresblocks:1>, <minecraft:pumpkin_seeds>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ceresblocks:1>, <minecraft:carrot>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ceresblocks:1>, <minecraft:potato>, 75);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ceres:2>, <minecraft:clay_ball>, 10);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ceres:2>, <minecraft:dye:4>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ceres:2>, <GalacticraftCore:tile.fallenMeteor>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ceres:2>, <minecraft:ice>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ceres:2>, <GalacticraftCore:item.basicItem:2>,30);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ceres:2>, <exnihilo:exnihilo.copper_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ceres:2>, <exnihilo:exnihilo.tin_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ceres:2>, <exnihilo:exnihilo.iron_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ceres:2>, <ExtraPlanets:tile.ceres:6>, 100);
-
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ceresGravel>, <minecraft:diamond>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ceresGravel>, <minecraft:emerald>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ceresGravel>, <minecraft:flint>, 4);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ceresGravel>, <exnihilo:exnihilo.tin_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ceresGravel>, <exnihilo:exnihilo.iron_broken>, 5);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ceresGravel>, <exnihilo:exnihilo.copper_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ceresGravel>, <exnihilo:exnihilo.gold_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ceresGravel>, <exnihilo:exnihilo.aluminum_broken>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ceresGravel>, <exnihilo:exnihilo.lead_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ceresGravel>, <minecraft:coal>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ceresGravel>, <minecraft:dye:4>, 20);
-
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:ceresGravel>, <minecraft:sand>, 1, 0);
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:tile.ceres:2>, <ExtraPlanets:ceresGravel>, 1, 0);
-
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.ceres>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.ceres:1>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.ceres:2>, <liquid:lava> * 100);
-
-// ================================================================================
-// JUPITER
-
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter>, <exnihilo:spores>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter>, <minecraft:glowstone_dust>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter>, <minecraft:dye:15>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter>, <minecraft:bone>, 9);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter>, <minecraft:flint>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter>, <minecraft:redstone>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter>, <minecraft:gunpowder>, 20);
-
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter:1>, <minecraft:blaze_rod>, 80);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter:1>, <exnihilo:stone>, 1);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter:1>, <exnihilo:seed_sugar_cane>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter:1>, <exnihilo:seed_grass>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter:1>, <exnihilo:seed_cactus>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter:1>, <minecraft:wheat_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter:1>, <exnihilo:seed_oak>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter:1>, <minecraft:melon_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter:1>, <minecraft:pumpkin_seeds>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter:1>, <minecraft:carrot>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter:1>, <minecraft:potato>, 75);
-
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter:2>, <minecraft:clay_ball>, 10);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter:2>, <minecraft:dye:4>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter:2>, <GalacticraftCore:tile.fallenMeteor>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter:2>, <minecraft:ice>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter:2>, <GalacticraftCore:item.basicItem:2>,30);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter:2>, <exnihilo:exnihilo.copper_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter:2>, <exnihilo:exnihilo.tin_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter:2>, <exnihilo:exnihilo.iron_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter:2>, <ExtraPlanets:tile.jupiter:6>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.jupiter:2>, <ExtraPlanets:tile.jupiter:7>, 100);
-
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:jupiterGravel>, <minecraft:diamond>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:jupiterGravel>, <minecraft:emerald>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:jupiterGravel>, <minecraft:flint>, 4);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:jupiterGravel>, <exnihilo:exnihilo.tin_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:jupiterGravel>, <exnihilo:exnihilo.iron_broken>, 5);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:jupiterGravel>, <exnihilo:exnihilo.copper_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:jupiterGravel>, <exnihilo:exnihilo.gold_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:jupiterGravel>, <exnihilo:exnihilo.aluminum_broken>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:jupiterGravel>, <exnihilo:exnihilo.lead_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:jupiterGravel>, <minecraft:coal>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:jupiterGravel>, <minecraft:dye:4>, 20);
-
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:jupiterGravel>, <minecraft:sand>, 1, 0);
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:tile.jupiter:2>, <ExtraPlanets:jupiterGravel>, 1, 0);
-
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.jupiter>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.jupiter:1>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.jupiter:2>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:ceresblocks>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:ceresblocks:1>, <liquid:lava> * 100);
 
 // ================================================================================
 // IO
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.io>, <exnihilo:spores>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.io>, <minecraft:glowstone_dust>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.io>, <minecraft:dye:15>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.io>, <minecraft:bone>, 9);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.io>, <minecraft:flint>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.io>, <minecraft:redstone>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.io>, <minecraft:gunpowder>, 20);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks>, <exnihilo:spores>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks>, <minecraft:glowstone_dust>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks>, <minecraft:dye:15>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks>, <minecraft:bone>, 9);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks>, <minecraft:flint>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks>, <minecraft:redstone>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks>, <minecraft:gunpowder>, 20);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.io:1>, <minecraft:blaze_rod>, 80);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.io:1>, <exnihilo:stone>, 1);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.io:1>, <exnihilo:seed_sugar_cane>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.io:1>, <exnihilo:seed_grass>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.io:1>, <exnihilo:seed_cactus>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.io:1>, <minecraft:wheat_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.io:1>, <exnihilo:seed_oak>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.io:1>, <minecraft:melon_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.io:1>, <minecraft:pumpkin_seeds>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.io:1>, <minecraft:carrot>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.io:1>, <minecraft:potato>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks:2>, <minecraft:blaze_rod>, 80);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks:2>, <exnihilo:stone>, 1);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks:2>, <exnihilo:seed_sugar_cane>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks:2>, <exnihilo:seed_grass>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks:2>, <exnihilo:seed_cactus>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks:2>, <minecraft:wheat_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks:2>, <exnihilo:seed_oak>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks:2>, <minecraft:melon_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks:2>, <minecraft:pumpkin_seeds>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks:2>, <minecraft:carrot>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks:2>, <minecraft:potato>, 75);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.io:2>, <minecraft:clay_ball>, 10);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.io:2>, <minecraft:dye:4>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.io:2>, <GalacticraftCore:tile.fallenMeteor>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.io:2>, <minecraft:ice>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.io:2>, <GalacticraftCore:item.basicItem:2>,30);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.io:2>, <exnihilo:exnihilo.copper_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.io:2>, <exnihilo:exnihilo.tin_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.io:2>, <exnihilo:exnihilo.iron_broken>, 15);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:iodualstone>, <minecraft:clay_ball>, 10);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:iodualstone>, <minecraft:dye:4>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:iodualstone>, <GalacticraftCore:tile.fallenMeteor>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:iodualstone>, <minecraft:ice>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:iodualstone>, <GalacticraftCore:item.basicItem:2>,30);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:iodualstone>, <exnihilo:exnihilo.copper_broken>, 15);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:iodualstone>, <exnihilo:exnihilo.tin_broken>, 15);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:iodualstone>, <exnihilo:exnihilo.iron_broken>, 15);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ioGravel>, <minecraft:diamond>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ioGravel>, <minecraft:emerald>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ioGravel>, <minecraft:flint>, 4);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ioGravel>, <exnihilo:exnihilo.tin_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ioGravel>, <exnihilo:exnihilo.iron_broken>, 5);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ioGravel>, <exnihilo:exnihilo.copper_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ioGravel>, <exnihilo:exnihilo.gold_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ioGravel>, <exnihilo:exnihilo.aluminum_broken>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ioGravel>, <exnihilo:exnihilo.lead_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ioGravel>, <minecraft:coal>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ioGravel>, <minecraft:dye:4>, 20);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks:1>, <minecraft:diamond>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks:1>, <minecraft:emerald>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks:1>, <minecraft:flint>, 4);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks:1>, <exnihilo:exnihilo.tin_broken>, 17);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks:1>, <exnihilo:exnihilo.iron_broken>, 5);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks:1>, <exnihilo:exnihilo.copper_broken>, 17);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks:1>, <exnihilo:exnihilo.gold_broken>, 33);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks:1>, <exnihilo:exnihilo.aluminum_broken>, 8);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks:1>, <exnihilo:exnihilo.lead_broken>, 33);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks:1>, <minecraft:coal>, 8);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ioblocks:1>, <minecraft:dye:4>, 20);
 
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:ioGravel>, <minecraft:sand>, 1, 0);
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:tile.io:2>, <ExtraPlanets:ioGravel>, 1, 0);
-
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.io>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.io:1>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.io:2>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:ioblocks>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:ioblocks:2>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:iodualstone>, <liquid:lava> * 100);
 
 // ================================================================================
 // EUROPA
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.europa>, <exnihilo:spores>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.europa>, <minecraft:glowstone_dust>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.europa>, <minecraft:dye:15>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.europa>, <minecraft:bone>, 9);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.europa>, <minecraft:flint>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.europa>, <minecraft:redstone>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.europa>, <minecraft:gunpowder>, 20);
+//mods.exnihilo.Sieve.addRecipe(<GalaxySpace:europagrunt>, <exnihilo:spores>, 100);
+//mods.exnihilo.Sieve.addRecipe(<GalaxySpace:europagrunt>, <minecraft:glowstone_dust>, 3);
+//mods.exnihilo.Sieve.addRecipe(<GalaxySpace:europagrunt>, <minecraft:dye:15>, 2);
+//mods.exnihilo.Sieve.addRecipe(<GalaxySpace:europagrunt>, <minecraft:bone>, 9);
+//mods.exnihilo.Sieve.addRecipe(<GalaxySpace:europagrunt>, <minecraft:flint>, 3);
+//mods.exnihilo.Sieve.addRecipe(<GalaxySpace:europagrunt>, <minecraft:redstone>, 2);
+//mods.exnihilo.Sieve.addRecipe(<GalaxySpace:europagrunt>, <minecraft:gunpowder>, 20);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.europa:1>, <minecraft:blaze_rod>, 80);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.europa:1>, <exnihilo:stone>, 1);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.europa:1>, <exnihilo:seed_sugar_cane>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.europa:1>, <exnihilo:seed_grass>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.europa:1>, <exnihilo:seed_cactus>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.europa:1>, <minecraft:wheat_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.europa:1>, <exnihilo:seed_oak>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.europa:1>, <minecraft:melon_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.europa:1>, <minecraft:pumpkin_seeds>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.europa:1>, <minecraft:carrot>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.europa:1>, <minecraft:potato>, 75);
+//mods.exnihilo.Sieve.addRecipe(<GalaxySpace:europagrunt:1>, <minecraft:blaze_rod>, 80);
+//mods.exnihilo.Sieve.addRecipe(<GalaxySpace:europagrunt:1>, <exnihilo:stone>, 1);
+//mods.exnihilo.Sieve.addRecipe(<GalaxySpace:europagrunt:1>, <exnihilo:seed_sugar_cane>, 100);
+//mods.exnihilo.Sieve.addRecipe(<GalaxySpace:europagrunt:1>, <exnihilo:seed_grass>, 100);
+//mods.exnihilo.Sieve.addRecipe(<GalaxySpace:europagrunt:1>, <exnihilo:seed_cactus>, 100);
+//mods.exnihilo.Sieve.addRecipe(<GalaxySpace:europagrunt:1>, <minecraft:wheat_seeds>, 60);
+//mods.exnihilo.Sieve.addRecipe(<GalaxySpace:europagrunt:1>, <exnihilo:seed_oak>, 50);
+//mods.exnihilo.Sieve.addRecipe(<GalaxySpace:europagrunt:1>, <minecraft:melon_seeds>, 60);
+//mods.exnihilo.Sieve.addRecipe(<GalaxySpace:europagrunt:1>, <minecraft:pumpkin_seeds>, 75);
+//mods.exnihilo.Sieve.addRecipe(<GalaxySpace:europagrunt:1>, <minecraft:carrot>, 75);
+//mods.exnihilo.Sieve.addRecipe(<GalaxySpace:europagrunt:1>, <minecraft:potato>, 75);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.europa:2>, <minecraft:clay_ball>, 10);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.europa:2>, <minecraft:dye:4>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.europa:2>, <GalacticraftCore:tile.fallenMeteor>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.europa:2>, <minecraft:ice>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.europa:2>, <GalacticraftCore:item.basicItem:2>,30);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.europa:2>, <exnihilo:exnihilo.copper_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.europa:2>, <exnihilo:exnihilo.tin_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.europa:2>, <exnihilo:exnihilo.iron_broken>, 15);
-
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:europaGravel>, <minecraft:diamond>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:europaGravel>, <minecraft:emerald>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:europaGravel>, <minecraft:flint>, 4);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:europaGravel>, <exnihilo:exnihilo.tin_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:europaGravel>, <exnihilo:exnihilo.iron_broken>, 5);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:europaGravel>, <exnihilo:exnihilo.copper_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:europaGravel>, <exnihilo:exnihilo.gold_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:europaGravel>, <exnihilo:exnihilo.aluminum_broken>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:europaGravel>, <exnihilo:exnihilo.lead_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:europaGravel>, <minecraft:coal>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:europaGravel>, <minecraft:dye:4>, 20);
-
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:europaGravel>, <minecraft:sand>, 1, 0);
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:tile.europa:2>, <ExtraPlanets:europaGravel>, 1, 0);
-
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.europa>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.europa:1>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.europa:2>, <liquid:lava> * 100);
+//mods.exnihilo.Crucible.addRecipe(<GalaxySpace:europagrunt>, <liquid:lava> * 100);
 
 // ================================================================================
 // GANYMEDE
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ganymede>, <exnihilo:spores>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ganymede>, <minecraft:glowstone_dust>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ganymede>, <minecraft:dye:15>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ganymede>, <minecraft:bone>, 9);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ganymede>, <minecraft:flint>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ganymede>, <minecraft:redstone>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ganymede>, <minecraft:gunpowder>, 20);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ganymedeblocks>, <exnihilo:spores>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ganymedeblocks>, <minecraft:glowstone_dust>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ganymedeblocks>, <minecraft:dye:15>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ganymedeblocks>, <minecraft:bone>, 9);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ganymedeblocks>, <minecraft:flint>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ganymedeblocks>, <minecraft:redstone>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ganymedeblocks>, <minecraft:gunpowder>, 20);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ganymede:1>, <minecraft:blaze_rod>, 80);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ganymede:1>, <exnihilo:stone>, 1);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ganymede:1>, <exnihilo:seed_sugar_cane>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ganymede:1>, <exnihilo:seed_grass>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ganymede:1>, <exnihilo:seed_cactus>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ganymede:1>, <minecraft:wheat_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ganymede:1>, <exnihilo:seed_oak>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ganymede:1>, <minecraft:melon_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ganymede:1>, <minecraft:pumpkin_seeds>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ganymede:1>, <minecraft:carrot>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ganymede:1>, <minecraft:potato>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ganymedeblocks:1>, <minecraft:blaze_rod>, 80);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ganymedeblocks:1>, <exnihilo:stone>, 1);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ganymedeblocks:1>, <exnihilo:seed_sugar_cane>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ganymedeblocks:1>, <exnihilo:seed_grass>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ganymedeblocks:1>, <exnihilo:seed_cactus>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ganymedeblocks:1>, <minecraft:wheat_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ganymedeblocks:1>, <exnihilo:seed_oak>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ganymedeblocks:1>, <minecraft:melon_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ganymedeblocks:1>, <minecraft:pumpkin_seeds>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ganymedeblocks:1>, <minecraft:carrot>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:ganymedeblocks:1>, <minecraft:potato>, 75);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ganymede:2>, <minecraft:clay_ball>, 10);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ganymede:2>, <minecraft:dye:4>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ganymede:2>, <GalacticraftCore:tile.fallenMeteor>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ganymede:2>, <minecraft:ice>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ganymede:2>, <GalacticraftCore:item.basicItem:2>,30);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ganymede:2>, <exnihilo:exnihilo.copper_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ganymede:2>, <exnihilo:exnihilo.tin_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.ganymede:2>, <exnihilo:exnihilo.iron_broken>, 15);
-
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ganymedeGravel>, <minecraft:diamond>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ganymedeGravel>, <minecraft:emerald>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ganymedeGravel>, <minecraft:flint>, 4);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ganymedeGravel>, <exnihilo:exnihilo.tin_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ganymedeGravel>, <exnihilo:exnihilo.iron_broken>, 5);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ganymedeGravel>, <exnihilo:exnihilo.copper_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ganymedeGravel>, <exnihilo:exnihilo.gold_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ganymedeGravel>, <exnihilo:exnihilo.aluminum_broken>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ganymedeGravel>, <exnihilo:exnihilo.lead_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ganymedeGravel>, <minecraft:coal>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:ganymedeGravel>, <minecraft:dye:4>, 20);
-
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:ganymedeGravel>, <minecraft:sand>, 1, 0);
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:tile.ganymede:2>, <ExtraPlanets:ganymedeGravel>, 1, 0);
-
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.ganymede>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.ganymede:1>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.ganymede:2>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:ganymedeblocks>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:ganymedeblocks:1>, <liquid:lava> * 100);
 
 // ================================================================================
 // CALLISTO
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.callisto>, <exnihilo:spores>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.callisto>, <minecraft:glowstone_dust>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.callisto>, <minecraft:dye:15>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.callisto>, <minecraft:bone>, 9);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.callisto>, <minecraft:flint>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.callisto>, <minecraft:redstone>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.callisto>, <minecraft:gunpowder>, 20);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:callistoblocks>, <exnihilo:spores>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:callistoblocks>, <minecraft:glowstone_dust>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:callistoblocks>, <minecraft:dye:15>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:callistoblocks>, <minecraft:bone>, 9);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:callistoblocks>, <minecraft:flint>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:callistoblocks>, <minecraft:redstone>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:callistoblocks>, <minecraft:gunpowder>, 20);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.callisto:1>, <minecraft:blaze_rod>, 80);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.callisto:1>, <exnihilo:stone>, 1);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.callisto:1>, <exnihilo:seed_sugar_cane>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.callisto:1>, <exnihilo:seed_grass>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.callisto:1>, <exnihilo:seed_cactus>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.callisto:1>, <minecraft:wheat_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.callisto:1>, <exnihilo:seed_oak>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.callisto:1>, <minecraft:melon_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.callisto:1>, <minecraft:pumpkin_seeds>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.callisto:1>, <minecraft:carrot>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.callisto:1>, <minecraft:potato>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:callistoblocks:1>, <minecraft:blaze_rod>, 80);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:callistoblocks:1>, <exnihilo:stone>, 1);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:callistoblocks:1>, <exnihilo:seed_sugar_cane>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:callistoblocks:1>, <exnihilo:seed_grass>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:callistoblocks:1>, <exnihilo:seed_cactus>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:callistoblocks:1>, <minecraft:wheat_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:callistoblocks:1>, <exnihilo:seed_oak>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:callistoblocks:1>, <minecraft:melon_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:callistoblocks:1>, <minecraft:pumpkin_seeds>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:callistoblocks:1>, <minecraft:carrot>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:callistoblocks:1>, <minecraft:potato>, 75);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.callisto:2>, <minecraft:clay_ball>, 10);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.callisto:2>, <minecraft:dye:4>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.callisto:2>, <GalacticraftCore:tile.fallenMeteor>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.callisto:2>, <minecraft:ice>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.callisto:2>, <GalacticraftCore:item.basicItem:2>,30);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.callisto:2>, <exnihilo:exnihilo.copper_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.callisto:2>, <exnihilo:exnihilo.tin_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.callisto:2>, <exnihilo:exnihilo.iron_broken>, 15);
-
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:callistoGravel>, <minecraft:diamond>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:callistoGravel>, <minecraft:emerald>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:callistoGravel>, <minecraft:flint>, 4);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:callistoGravel>, <exnihilo:exnihilo.tin_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:callistoGravel>, <exnihilo:exnihilo.iron_broken>, 5);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:callistoGravel>, <exnihilo:exnihilo.copper_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:callistoGravel>, <exnihilo:exnihilo.gold_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:callistoGravel>, <exnihilo:exnihilo.aluminum_broken>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:callistoGravel>, <exnihilo:exnihilo.lead_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:callistoGravel>, <minecraft:coal>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:callistoGravel>, <minecraft:dye:4>, 20);
-
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:callistoGravel>, <minecraft:sand>, 1, 0);
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:tile.callisto:2>, <ExtraPlanets:callistoGravel>, 1, 0);
-
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.callisto>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.callisto:1>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.callisto:2>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:callistoblocks>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:callistoblocks:1>, <liquid:lava> * 100);
 
 // ================================================================================
-// SATURN
+// ENCELADUS
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.saturn>, <exnihilo:spores>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.saturn>, <minecraft:glowstone_dust>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.saturn>, <minecraft:dye:15>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.saturn>, <minecraft:bone>, 9);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.saturn>, <minecraft:flint>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.saturn>, <minecraft:redstone>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.saturn>, <minecraft:gunpowder>, 20);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:enceladusblocks>, <exnihilo:spores>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:enceladusblocks>, <minecraft:glowstone_dust>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:enceladusblocks>, <minecraft:dye:15>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:enceladusblocks>, <minecraft:bone>, 9);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:enceladusblocks>, <minecraft:flint>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:enceladusblocks>, <minecraft:redstone>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:enceladusblocks>, <minecraft:gunpowder>, 20);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.saturn:1>, <minecraft:blaze_rod>, 80);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.saturn:1>, <exnihilo:stone>, 1);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.saturn:1>, <exnihilo:seed_sugar_cane>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.saturn:1>, <exnihilo:seed_grass>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.saturn:1>, <exnihilo:seed_cactus>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.saturn:1>, <minecraft:wheat_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.saturn:1>, <exnihilo:seed_oak>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.saturn:1>, <minecraft:melon_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.saturn:1>, <minecraft:pumpkin_seeds>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.saturn:1>, <minecraft:carrot>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.saturn:1>, <minecraft:potato>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:enceladusblocks:1>, <minecraft:blaze_rod>, 80);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:enceladusblocks:1>, <exnihilo:stone>, 1);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:enceladusblocks:1>, <exnihilo:seed_sugar_cane>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:enceladusblocks:1>, <exnihilo:seed_grass>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:enceladusblocks:1>, <exnihilo:seed_cactus>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:enceladusblocks:1>, <minecraft:wheat_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:enceladusblocks:1>, <exnihilo:seed_oak>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:enceladusblocks:1>, <minecraft:melon_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:enceladusblocks:1>, <minecraft:pumpkin_seeds>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:enceladusblocks:1>, <minecraft:carrot>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:enceladusblocks:1>, <minecraft:potato>, 75);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.saturn:2>, <minecraft:clay_ball>, 10);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.saturn:2>, <minecraft:dye:4>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.saturn:2>, <GalacticraftCore:tile.fallenMeteor>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.saturn:2>, <minecraft:ice>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.saturn:2>, <GalacticraftCore:item.basicItem:2>,30);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.saturn:2>, <exnihilo:exnihilo.copper_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.saturn:2>, <exnihilo:exnihilo.tin_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.saturn:2>, <exnihilo:exnihilo.iron_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.saturn:2>, <ExtraPlanets:tile.saturn:6>, 100);
-
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:saturnGravel>, <minecraft:diamond>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:saturnGravel>, <minecraft:emerald>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:saturnGravel>, <minecraft:flint>, 4);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:saturnGravel>, <exnihilo:exnihilo.tin_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:saturnGravel>, <exnihilo:exnihilo.iron_broken>, 5);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:saturnGravel>, <exnihilo:exnihilo.copper_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:saturnGravel>, <exnihilo:exnihilo.gold_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:saturnGravel>, <exnihilo:exnihilo.aluminum_broken>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:saturnGravel>, <exnihilo:exnihilo.lead_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:saturnGravel>, <minecraft:coal>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:saturnGravel>, <minecraft:dye:4>, 20);
-
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:saturnGravel>, <minecraft:sand>, 1, 0);
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:tile.saturn:2>, <ExtraPlanets:saturnGravel>, 1, 0);
-
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.saturn>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.saturn:1>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.saturn:2>, <liquid:lava> * 100);
-
-// ================================================================================
-// RHEA
-
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.rhea>, <exnihilo:spores>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.rhea>, <minecraft:glowstone_dust>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.rhea>, <minecraft:dye:15>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.rhea>, <minecraft:bone>, 9);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.rhea>, <minecraft:flint>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.rhea>, <minecraft:redstone>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.rhea>, <minecraft:gunpowder>, 20);
-
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.rhea:1>, <minecraft:blaze_rod>, 80);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.rhea:1>, <exnihilo:stone>, 1);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.rhea:1>, <exnihilo:seed_sugar_cane>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.rhea:1>, <exnihilo:seed_grass>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.rhea:1>, <exnihilo:seed_cactus>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.rhea:1>, <minecraft:wheat_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.rhea:1>, <exnihilo:seed_oak>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.rhea:1>, <minecraft:melon_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.rhea:1>, <minecraft:pumpkin_seeds>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.rhea:1>, <minecraft:carrot>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.rhea:1>, <minecraft:potato>, 75);
-
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.rhea:2>, <minecraft:clay_ball>, 10);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.rhea:2>, <minecraft:dye:4>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.rhea:2>, <GalacticraftCore:tile.fallenMeteor>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.rhea:2>, <minecraft:ice>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.rhea:2>, <GalacticraftCore:item.basicItem:2>,30);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.rhea:2>, <exnihilo:exnihilo.copper_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.rhea:2>, <exnihilo:exnihilo.tin_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.rhea:2>, <exnihilo:exnihilo.iron_broken>, 15);
-
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.rhea>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.rhea:1>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.rhea:2>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:enceladusblocks:1>, <liquid:lava> * 100);
 
 // ================================================================================
 // TITAN
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.titan>, <exnihilo:spores>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.titan>, <minecraft:glowstone_dust>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.titan>, <minecraft:dye:15>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.titan>, <minecraft:bone>, 9);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.titan>, <minecraft:flint>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.titan>, <minecraft:redstone>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.titan>, <minecraft:gunpowder>, 20);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:titanblocks>, <exnihilo:spores>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:titanblocks>, <minecraft:glowstone_dust>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:titanblocks>, <minecraft:dye:15>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:titanblocks>, <minecraft:bone>, 9);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:titanblocks>, <minecraft:flint>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:titanblocks>, <minecraft:redstone>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:titanblocks>, <minecraft:gunpowder>, 20);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.titan:1>, <minecraft:blaze_rod>, 80);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.titan:1>, <exnihilo:stone>, 1);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.titan:1>, <exnihilo:seed_sugar_cane>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.titan:1>, <exnihilo:seed_grass>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.titan:1>, <exnihilo:seed_cactus>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.titan:1>, <minecraft:wheat_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.titan:1>, <exnihilo:seed_oak>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.titan:1>, <minecraft:melon_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.titan:1>, <minecraft:pumpkin_seeds>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.titan:1>, <minecraft:carrot>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.titan:1>, <minecraft:potato>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:titanblocks:1>, <minecraft:blaze_rod>, 80);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:titanblocks:1>, <exnihilo:stone>, 1);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:titanblocks:1>, <exnihilo:seed_sugar_cane>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:titanblocks:1>, <exnihilo:seed_grass>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:titanblocks:1>, <exnihilo:seed_cactus>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:titanblocks:1>, <minecraft:wheat_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:titanblocks:1>, <exnihilo:seed_oak>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:titanblocks:1>, <minecraft:melon_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:titanblocks:1>, <minecraft:pumpkin_seeds>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:titanblocks:1>, <minecraft:carrot>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:titanblocks:1>, <minecraft:potato>, 75);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.titan:2>, <minecraft:clay_ball>, 10);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.titan:2>, <minecraft:dye:4>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.titan:2>, <GalacticraftCore:tile.fallenMeteor>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.titan:2>, <minecraft:ice>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.titan:2>, <GalacticraftCore:item.basicItem:2>,30);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.titan:2>, <exnihilo:exnihilo.copper_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.titan:2>, <exnihilo:exnihilo.tin_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.titan:2>, <exnihilo:exnihilo.iron_broken>, 15);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:titanblocks:2>, <minecraft:clay_ball>, 10);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:titanblocks:2>, <minecraft:dye:4>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:titanblocks:2>, <GalacticraftCore:tile.fallenMeteor>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:titanblocks:2>, <minecraft:ice>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:titanblocks:2>, <GalacticraftCore:item.basicItem:2>,30);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:titanblocks:2>, <exnihilo:exnihilo.copper_broken>, 15);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:titanblocks:2>, <exnihilo:exnihilo.tin_broken>, 15);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:titanblocks:2>, <exnihilo:exnihilo.iron_broken>, 15);
 
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.titan>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.titan:1>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.titan:2>, <liquid:lava> * 100);
-
-// ================================================================================
-// URANUS
-
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.uranus>, <exnihilo:spores>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.uranus>, <minecraft:glowstone_dust>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.uranus>, <minecraft:dye:15>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.uranus>, <minecraft:bone>, 9);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.uranus>, <minecraft:flint>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.uranus>, <minecraft:redstone>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.uranus>, <minecraft:gunpowder>, 20);
-
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.uranus:1>, <minecraft:blaze_rod>, 80);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.uranus:1>, <exnihilo:stone>, 1);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.uranus:1>, <exnihilo:seed_sugar_cane>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.uranus:1>, <exnihilo:seed_grass>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.uranus:1>, <exnihilo:seed_cactus>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.uranus:1>, <minecraft:wheat_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.uranus:1>, <exnihilo:seed_oak>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.uranus:1>, <minecraft:melon_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.uranus:1>, <minecraft:pumpkin_seeds>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.uranus:1>, <minecraft:carrot>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.uranus:1>, <minecraft:potato>, 75);
-
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.uranus:2>, <minecraft:clay_ball>, 10);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.uranus:2>, <minecraft:dye:4>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.uranus:2>, <GalacticraftCore:tile.fallenMeteor>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.uranus:2>, <minecraft:ice>, 5);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.uranus:2>, <GalacticraftCore:item.basicItem:2>,30);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.uranus:2>, <exnihilo:exnihilo.copper_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.uranus:2>, <exnihilo:exnihilo.tin_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.uranus:2>, <exnihilo:exnihilo.iron_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.uranus:2>, <ExtraPlanets:tile.uranus:3>, 100);
-
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.uranus>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.uranus:1>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.uranus:2>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:titanblocks>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:titanblocks:1>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:titanblocks:2>, <liquid:lava> * 100);
 
 // ================================================================================
-// NEPTUNE
+// OBERON
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.neptune>, <exnihilo:spores>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.neptune>, <minecraft:glowstone_dust>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.neptune>, <minecraft:dye:15>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.neptune>, <minecraft:bone>, 9);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.neptune>, <minecraft:flint>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.neptune>, <minecraft:redstone>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.neptune>, <minecraft:gunpowder>, 20);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:oberonblocks>, <exnihilo:spores>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:oberonblocks>, <minecraft:glowstone_dust>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:oberonblocks>, <minecraft:dye:15>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:oberonblocks>, <minecraft:bone>, 9);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:oberonblocks>, <minecraft:flint>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:oberonblocks>, <minecraft:redstone>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:oberonblocks>, <minecraft:gunpowder>, 20);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.neptune:1>, <minecraft:blaze_rod>, 80);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.neptune:1>, <exnihilo:stone>, 1);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.neptune:1>, <exnihilo:seed_sugar_cane>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.neptune:1>, <exnihilo:seed_grass>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.neptune:1>, <exnihilo:seed_cactus>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.neptune:1>, <minecraft:wheat_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.neptune:1>, <exnihilo:seed_oak>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.neptune:1>, <minecraft:melon_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.neptune:1>, <minecraft:pumpkin_seeds>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.neptune:1>, <minecraft:carrot>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.neptune:1>, <minecraft:potato>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:oberonblocks:1>, <minecraft:blaze_rod>, 80);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:oberonblocks:1>, <exnihilo:stone>, 1);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:oberonblocks:1>, <exnihilo:seed_sugar_cane>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:oberonblocks:1>, <exnihilo:seed_grass>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:oberonblocks:1>, <exnihilo:seed_cactus>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:oberonblocks:1>, <minecraft:wheat_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:oberonblocks:1>, <exnihilo:seed_oak>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:oberonblocks:1>, <minecraft:melon_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:oberonblocks:1>, <minecraft:pumpkin_seeds>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:oberonblocks:1>, <minecraft:carrot>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:oberonblocks:1>, <minecraft:potato>, 75);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.neptune:2>, <minecraft:clay_ball>, 10);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.neptune:2>, <minecraft:dye:4>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.neptune:2>, <GalacticraftCore:tile.fallenMeteor>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.neptune:2>, <minecraft:ice>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.neptune:2>, <GalacticraftCore:item.basicItem:2>,30);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.neptune:2>, <exnihilo:exnihilo.copper_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.neptune:2>, <exnihilo:exnihilo.tin_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.neptune:2>, <exnihilo:exnihilo.iron_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.neptune:2>, <ExtraPlanets:tile.neptune:6>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:oberonblocks:2>, <minecraft:clay_ball>, 10);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:oberonblocks:2>, <minecraft:dye:4>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:oberonblocks:2>, <GalacticraftCore:tile.fallenMeteor>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:oberonblocks:2>, <minecraft:ice>, 5);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:oberonblocks:2>, <GalacticraftCore:item.basicItem:2>,30);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:oberonblocks:2>, <exnihilo:exnihilo.copper_broken>, 15);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:oberonblocks:2>, <exnihilo:exnihilo.tin_broken>, 15);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:oberonblocks:2>, <exnihilo:exnihilo.iron_broken>, 15);
 
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.neptune>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.neptune:1>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.neptune:2>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:oberonblocks>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:oberonblocks:1>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:oberonblocks:2>, <liquid:lava> * 100);
+
+// ================================================================================
+// PROTEUS
+
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:proteusblocks>, <exnihilo:spores>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:proteusblocks>, <minecraft:glowstone_dust>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:proteusblocks>, <minecraft:dye:15>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:proteusblocks>, <minecraft:bone>, 9);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:proteusblocks>, <minecraft:flint>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:proteusblocks>, <minecraft:redstone>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:proteusblocks>, <minecraft:gunpowder>, 20);
+
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:proteusblocks:1>, <minecraft:blaze_rod>, 80);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:proteusblocks:1>, <exnihilo:stone>, 1);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:proteusblocks:1>, <exnihilo:seed_sugar_cane>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:proteusblocks:1>, <exnihilo:seed_grass>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:proteusblocks:1>, <exnihilo:seed_cactus>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:proteusblocks:1>, <minecraft:wheat_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:proteusblocks:1>, <exnihilo:seed_oak>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:proteusblocks:1>, <minecraft:melon_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:proteusblocks:1>, <minecraft:pumpkin_seeds>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:proteusblocks:1>, <minecraft:carrot>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:proteusblocks:1>, <minecraft:potato>, 75);
+
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:proteusblocks:2>, <minecraft:clay_ball>, 10);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:proteusblocks:2>, <minecraft:dye:4>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:proteusblocks:2>, <GalacticraftCore:tile.fallenMeteor>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:proteusblocks:2>, <minecraft:ice>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:proteusblocks:2>, <GalacticraftCore:item.basicItem:2>,30);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:proteusblocks:2>, <exnihilo:exnihilo.copper_broken>, 15);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:proteusblocks:2>, <exnihilo:exnihilo.tin_broken>, 15);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:proteusblocks:2>, <exnihilo:exnihilo.iron_broken>, 15);
+
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:proteusblocks>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:proteusblocks:1>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:proteusblocks:2>, <liquid:lava> * 100);
 
 // ================================================================================
 // TRITON
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.triton>, <exnihilo:spores>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.triton>, <minecraft:glowstone_dust>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.triton>, <minecraft:dye:15>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.triton>, <minecraft:bone>, 9);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.triton>, <minecraft:flint>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.triton>, <minecraft:redstone>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.triton>, <minecraft:gunpowder>, 20);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:tritonblocks>, <exnihilo:spores>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:tritonblocks>, <minecraft:glowstone_dust>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:tritonblocks>, <minecraft:dye:15>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:tritonblocks>, <minecraft:bone>, 9);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:tritonblocks>, <minecraft:flint>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:tritonblocks>, <minecraft:redstone>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:tritonblocks>, <minecraft:gunpowder>, 20);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.triton:1>, <minecraft:blaze_rod>, 80);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.triton:1>, <exnihilo:stone>, 1);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.triton:1>, <exnihilo:seed_sugar_cane>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.triton:1>, <exnihilo:seed_grass>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.triton:1>, <exnihilo:seed_cactus>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.triton:1>, <minecraft:wheat_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.triton:1>, <exnihilo:seed_oak>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.triton:1>, <minecraft:melon_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.triton:1>, <minecraft:pumpkin_seeds>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.triton:1>, <minecraft:carrot>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.triton:1>, <minecraft:potato>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:tritonblocks:1>, <minecraft:blaze_rod>, 80);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:tritonblocks:1>, <exnihilo:stone>, 1);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:tritonblocks:1>, <exnihilo:seed_sugar_cane>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:tritonblocks:1>, <exnihilo:seed_grass>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:tritonblocks:1>, <exnihilo:seed_cactus>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:tritonblocks:1>, <minecraft:wheat_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:tritonblocks:1>, <exnihilo:seed_oak>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:tritonblocks:1>, <minecraft:melon_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:tritonblocks:1>, <minecraft:pumpkin_seeds>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:tritonblocks:1>, <minecraft:carrot>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:tritonblocks:1>, <minecraft:potato>, 75);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.triton:2>, <minecraft:clay_ball>, 10);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.triton:2>, <minecraft:dye:4>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.triton:2>, <GalacticraftCore:tile.fallenMeteor>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.triton:2>, <minecraft:ice>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.triton:2>, <GalacticraftCore:item.basicItem:2>,30);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.triton:2>, <exnihilo:exnihilo.copper_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.triton:2>, <exnihilo:exnihilo.tin_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.triton:2>, <exnihilo:exnihilo.iron_broken>, 15);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:tritonblocks:2>, <minecraft:clay_ball>, 10);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:tritonblocks:2>, <minecraft:dye:4>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:tritonblocks:2>, <GalacticraftCore:tile.fallenMeteor>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:tritonblocks:2>, <minecraft:ice>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:tritonblocks:2>, <GalacticraftCore:item.basicItem:2>,30);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:tritonblocks:2>, <exnihilo:exnihilo.copper_broken>, 15);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:tritonblocks:2>, <exnihilo:exnihilo.tin_broken>, 15);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:tritonblocks:2>, <exnihilo:exnihilo.iron_broken>, 15);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tritonGravel>, <minecraft:diamond>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tritonGravel>, <minecraft:emerald>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tritonGravel>, <minecraft:flint>, 4);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tritonGravel>, <exnihilo:exnihilo.tin_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tritonGravel>, <exnihilo:exnihilo.iron_broken>, 5);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tritonGravel>, <exnihilo:exnihilo.copper_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tritonGravel>, <exnihilo:exnihilo.gold_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tritonGravel>, <exnihilo:exnihilo.aluminum_broken>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tritonGravel>, <exnihilo:exnihilo.lead_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tritonGravel>, <minecraft:coal>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tritonGravel>, <minecraft:dye:4>, 20);
-
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:tritonGravel>, <minecraft:sand>, 1, 0);
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:tile.triton:2>, <ExtraPlanets:tritonGravel>, 1, 0);
-
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.triton>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.triton:1>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.triton:2>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:tritonblocks>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:tritonblocks:1>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:tritonblocks:2>, <liquid:lava> * 100);
 
 // ================================================================================
 // PLUTO
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.pluto>, <exnihilo:spores>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.pluto>, <minecraft:glowstone_dust>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.pluto>, <minecraft:dye:15>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.pluto>, <minecraft:bone>, 9);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.pluto>, <minecraft:flint>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.pluto>, <minecraft:redstone>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.pluto>, <minecraft:gunpowder>, 20);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks>, <exnihilo:spores>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks>, <minecraft:glowstone_dust>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks>, <minecraft:dye:15>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks>, <minecraft:bone>, 9);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks>, <minecraft:flint>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks>, <minecraft:redstone>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks>, <minecraft:gunpowder>, 20);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.pluto:1>, <minecraft:blaze_rod>, 80);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.pluto:1>, <exnihilo:stone>, 1);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.pluto:1>, <exnihilo:seed_sugar_cane>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.pluto:1>, <exnihilo:seed_grass>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.pluto:1>, <exnihilo:seed_cactus>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.pluto:1>, <minecraft:wheat_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.pluto:1>, <exnihilo:seed_oak>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.pluto:1>, <minecraft:melon_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.pluto:1>, <minecraft:pumpkin_seeds>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.pluto:1>, <minecraft:carrot>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.pluto:1>, <minecraft:potato>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:1>, <exnihilo:spores>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:1>, <minecraft:glowstone_dust>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:1>, <minecraft:dye:15>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:1>, <minecraft:bone>, 9);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:1>, <minecraft:flint>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:1>, <minecraft:redstone>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:1>, <minecraft:gunpowder>, 20);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.pluto:2>, <minecraft:clay_ball>, 10);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.pluto:2>, <minecraft:dye:4>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.pluto:2>, <GalacticraftCore:tile.fallenMeteor>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.pluto:2>, <minecraft:ice>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.pluto:2>, <GalacticraftCore:item.basicItem:2>,30);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.pluto:2>, <exnihilo:exnihilo.copper_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.pluto:2>, <exnihilo:exnihilo.tin_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.pluto:2>, <exnihilo:exnihilo.iron_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.pluto:2>, <ExtraPlanets:tile.pluto:6>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:2>, <exnihilo:spores>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:2>, <minecraft:glowstone_dust>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:2>, <minecraft:dye:15>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:2>, <minecraft:bone>, 9);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:2>, <minecraft:flint>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:2>, <minecraft:redstone>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:2>, <minecraft:gunpowder>, 20);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:plutoGravel>, <minecraft:diamond>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:plutoGravel>, <minecraft:emerald>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:plutoGravel>, <minecraft:flint>, 4);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:plutoGravel>, <exnihilo:exnihilo.tin_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:plutoGravel>, <exnihilo:exnihilo.iron_broken>, 5);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:plutoGravel>, <exnihilo:exnihilo.copper_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:plutoGravel>, <exnihilo:exnihilo.gold_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:plutoGravel>, <exnihilo:exnihilo.aluminum_broken>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:plutoGravel>, <exnihilo:exnihilo.lead_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:plutoGravel>, <minecraft:coal>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:plutoGravel>, <minecraft:dye:4>, 20);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:3>, <exnihilo:spores>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:3>, <minecraft:glowstone_dust>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:3>, <minecraft:dye:15>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:3>, <minecraft:bone>, 9);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:3>, <minecraft:flint>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:3>, <minecraft:redstone>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:3>, <minecraft:gunpowder>, 20);
 
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:plutoGravel>, <minecraft:sand>, 1, 0);
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:tile.pluto:2>, <ExtraPlanets:plutoGravel>, 1, 0);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:4>, <minecraft:blaze_rod>, 80);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:4>, <exnihilo:stone>, 1);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:4>, <exnihilo:seed_sugar_cane>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:4>, <exnihilo:seed_grass>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:4>, <exnihilo:seed_cactus>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:4>, <minecraft:wheat_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:4>, <exnihilo:seed_oak>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:4>, <minecraft:melon_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:4>, <minecraft:pumpkin_seeds>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:4>, <minecraft:carrot>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:4>, <minecraft:potato>, 75);
 
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.pluto>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.pluto:1>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.pluto:2>, <liquid:lava> * 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:5>, <minecraft:clay_ball>, 10);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:5>, <minecraft:dye:4>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:5>, <GalacticraftCore:tile.fallenMeteor>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:5>, <minecraft:ice>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:5>, <GalacticraftCore:item.basicItem:2>,30);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:5>, <exnihilo:exnihilo.copper_broken>, 15);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:5>, <exnihilo:exnihilo.tin_broken>, 15);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:plutoblocks:5>, <exnihilo:exnihilo.iron_broken>, 15);
+
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:plutoblocks:5>, <liquid:lava> * 100);
 
 // ================================================================================
-// ERIS
+// HAUMEA
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.eris>, <exnihilo:spores>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.eris>, <minecraft:glowstone_dust>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.eris>, <minecraft:dye:15>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.eris>, <minecraft:bone>, 9);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.eris>, <minecraft:flint>, 3);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.eris>, <minecraft:redstone>, 2);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.eris>, <minecraft:gunpowder>, 20);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:haumeablocks>, <exnihilo:spores>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:haumeablocks>, <minecraft:glowstone_dust>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:haumeablocks>, <minecraft:dye:15>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:haumeablocks>, <minecraft:bone>, 9);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:haumeablocks>, <minecraft:flint>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:haumeablocks>, <minecraft:redstone>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:haumeablocks>, <minecraft:gunpowder>, 20);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.eris:1>, <minecraft:blaze_rod>, 80);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.eris:1>, <exnihilo:stone>, 1);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.eris:1>, <exnihilo:seed_sugar_cane>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.eris:1>, <exnihilo:seed_grass>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.eris:1>, <exnihilo:seed_cactus>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.eris:1>, <minecraft:wheat_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.eris:1>, <exnihilo:seed_oak>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.eris:1>, <minecraft:melon_seeds>, 60);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.eris:1>, <minecraft:pumpkin_seeds>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.eris:1>, <minecraft:carrot>, 75);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.eris:1>, <minecraft:potato>, 75);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:haumeablocks>, <liquid:lava> * 100);
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.eris:2>, <minecraft:clay_ball>, 10);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.eris:2>, <minecraft:dye:4>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.eris:2>, <GalacticraftCore:tile.fallenMeteor>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.eris:2>, <minecraft:ice>, 50);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.eris:2>, <GalacticraftCore:item.basicItem:2>,30);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.eris:2>, <exnihilo:exnihilo.copper_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.eris:2>, <exnihilo:exnihilo.tin_broken>, 15);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:tile.eris:2>, <exnihilo:exnihilo.iron_broken>, 15);
+// ================================================================================
+// MAKEMAKE
 
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:erisGravel>, <minecraft:diamond>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:erisGravel>, <minecraft:emerald>, 100);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:erisGravel>, <minecraft:flint>, 4);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:erisGravel>, <exnihilo:exnihilo.tin_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:erisGravel>, <exnihilo:exnihilo.iron_broken>, 5);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:erisGravel>, <exnihilo:exnihilo.copper_broken>, 17);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:erisGravel>, <exnihilo:exnihilo.gold_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:erisGravel>, <exnihilo:exnihilo.aluminum_broken>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:erisGravel>, <exnihilo:exnihilo.lead_broken>, 33);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:erisGravel>, <minecraft:coal>, 8);
-mods.exnihilo.Sieve.addRecipe(<ExtraPlanets:erisGravel>, <minecraft:dye:4>, 20);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:makemakegrunt>, <exnihilo:spores>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:makemakegrunt>, <minecraft:glowstone_dust>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:makemakegrunt>, <minecraft:dye:15>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:makemakegrunt>, <minecraft:bone>, 9);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:makemakegrunt>, <minecraft:flint>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:makemakegrunt>, <minecraft:redstone>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:makemakegrunt>, <minecraft:gunpowder>, 20);
 
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:erisGravel>, <minecraft:sand>, 1, 0);
-mods.exnihilo.Hammer.addRecipe(<ExtraPlanets:tile.eris:2>, <ExtraPlanets:erisGravel>, 1, 0);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:makemakegrunt:1>, <minecraft:blaze_rod>, 80);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:makemakegrunt:1>, <exnihilo:stone>, 1);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:makemakegrunt:1>, <exnihilo:seed_sugar_cane>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:makemakegrunt:1>, <exnihilo:seed_grass>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:makemakegrunt:1>, <exnihilo:seed_cactus>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:makemakegrunt:1>, <minecraft:wheat_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:makemakegrunt:1>, <exnihilo:seed_oak>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:makemakegrunt:1>, <minecraft:melon_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:makemakegrunt:1>, <minecraft:pumpkin_seeds>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:makemakegrunt:1>, <minecraft:carrot>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:makemakegrunt:1>, <minecraft:potato>, 75);
 
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.eris>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.eris:1>, <liquid:lava> * 100);
-mods.exnihilo.Crucible.addRecipe(<ExtraPlanets:tile.eris:2>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:makemakegrunt>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:makemakegrunt:1>, <liquid:lava> * 100);
+
+// ================================================================================
+// ACENTAURIBB
+
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:acentauribbgrunt>, <exnihilo:spores>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:acentauribbgrunt>, <minecraft:glowstone_dust>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:acentauribbgrunt>, <minecraft:dye:15>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:acentauribbgrunt>, <minecraft:bone>, 9);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:acentauribbgrunt>, <minecraft:flint>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:acentauribbgrunt>, <minecraft:redstone>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:acentauribbgrunt>, <minecraft:gunpowder>, 20);
+
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:acentauribbsubgrunt>, <minecraft:blaze_rod>, 80);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:acentauribbsubgrunt>, <exnihilo:stone>, 1);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:acentauribbsubgrunt>, <exnihilo:seed_sugar_cane>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:acentauribbsubgrunt>, <exnihilo:seed_grass>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:acentauribbsubgrunt>, <exnihilo:seed_cactus>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:acentauribbsubgrunt>, <minecraft:wheat_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:acentauribbsubgrunt>, <exnihilo:seed_oak>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:acentauribbsubgrunt>, <minecraft:melon_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:acentauribbsubgrunt>, <minecraft:pumpkin_seeds>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:acentauribbsubgrunt>, <minecraft:carrot>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:acentauribbsubgrunt>, <minecraft:potato>, 75);
+
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:acentauribbgrunt>, <liquid:lava> * 500);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:acentauribbsubgrunt>, <liquid:lava> * 100);
+
+// ================================================================================
+// VEGAB
+
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:vegabgrunt>, <exnihilo:spores>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:vegabgrunt>, <minecraft:glowstone_dust>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:vegabgrunt>, <minecraft:dye:15>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:vegabgrunt>, <minecraft:bone>, 9);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:vegabgrunt>, <minecraft:flint>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:vegabgrunt>, <minecraft:redstone>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:vegabgrunt>, <minecraft:gunpowder>, 20);
+
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:vegabsubgrunt>, <minecraft:blaze_rod>, 80);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:vegabsubgrunt>, <exnihilo:stone>, 1);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:vegabsubgrunt>, <exnihilo:seed_sugar_cane>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:vegabsubgrunt>, <exnihilo:seed_grass>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:vegabsubgrunt>, <exnihilo:seed_cactus>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:vegabsubgrunt>, <minecraft:wheat_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:vegabsubgrunt>, <exnihilo:seed_oak>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:vegabsubgrunt>, <minecraft:melon_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:vegabsubgrunt>, <minecraft:pumpkin_seeds>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:vegabsubgrunt>, <minecraft:carrot>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:vegabsubgrunt>, <minecraft:potato>, 75);
+
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:vegabgrunt>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:vegabsubgrunt>, <liquid:lava> * 100);
+
+// ================================================================================
+// BARNARDA C
+
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaCdirt>, <exnihilo:spores>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaCdirt>, <minecraft:glowstone_dust>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaCdirt>, <minecraft:dye:15>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaCdirt>, <minecraft:bone>, 9);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaCdirt>, <minecraft:flint>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaCdirt>, <minecraft:redstone>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaCdirt>, <minecraft:gunpowder>, 20);
+
+// ================================================================================
+// BARNARDA E
+
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaEgrunt>, <exnihilo:spores>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaEgrunt>, <minecraft:glowstone_dust>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaEgrunt>, <minecraft:dye:15>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaEgrunt>, <minecraft:bone>, 9);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaEgrunt>, <minecraft:flint>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaEgrunt>, <minecraft:redstone>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaEgrunt>, <minecraft:gunpowder>, 20);
+
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaEsubgrunt>, <minecraft:blaze_rod>, 80);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaEsubgrunt>, <exnihilo:stone>, 1);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaEsubgrunt>, <exnihilo:seed_sugar_cane>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaEsubgrunt>, <exnihilo:seed_grass>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaEsubgrunt>, <exnihilo:seed_cactus>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaEsubgrunt>, <minecraft:wheat_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaEsubgrunt>, <exnihilo:seed_oak>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaEsubgrunt>, <minecraft:melon_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaEsubgrunt>, <minecraft:pumpkin_seeds>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaEsubgrunt>, <minecraft:carrot>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaEsubgrunt>, <minecraft:potato>, 75);
+
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:barnardaEgrunt>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:barnardaEsubgrunt>, <liquid:lava> * 100);
+
+// ================================================================================
+// BARNARDA F
+
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaFgrunt>, <exnihilo:spores>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaFgrunt>, <minecraft:glowstone_dust>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaFgrunt>, <minecraft:dye:15>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaFgrunt>, <minecraft:bone>, 9);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaFgrunt>, <minecraft:flint>, 3);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaFgrunt>, <minecraft:redstone>, 2);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaFgrunt>, <minecraft:gunpowder>, 20);
+
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaFsubgrunt>, <minecraft:blaze_rod>, 80);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaFsubgrunt>, <exnihilo:stone>, 1);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaFsubgrunt>, <exnihilo:seed_sugar_cane>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaFsubgrunt>, <exnihilo:seed_grass>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaFsubgrunt>, <exnihilo:seed_cactus>, 100);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaFsubgrunt>, <minecraft:wheat_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaFsubgrunt>, <exnihilo:seed_oak>, 50);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaFsubgrunt>, <minecraft:melon_seeds>, 60);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaFsubgrunt>, <minecraft:pumpkin_seeds>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaFsubgrunt>, <minecraft:carrot>, 75);
+mods.exnihilo.Sieve.addRecipe(<GalaxySpace:barnardaFsubgrunt>, <minecraft:potato>, 75);
+
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:barnardaFgrunt>, <liquid:lava> * 100);
+mods.exnihilo.Crucible.addRecipe(<GalaxySpace:barnardaFsubgrunt>, <liquid:lava> * 100);
 
 // ================================================================================
 // SIRIUS B
@@ -1113,7 +908,6 @@ mods.exnihilo.Crucible.addRecipe(<MorePlanet:nibiru_block:3>, <liquid:lava> * 10
 
 // ================================================================================
 // POLONGNIUS
-
 
 mods.exnihilo.Sieve.addRecipe(<MorePlanet:polongnius_block>, <exnihilo:spores>, 100);
 mods.exnihilo.Sieve.addRecipe(<MorePlanet:polongnius_block>, <minecraft:glowstone_dust>, 3);
