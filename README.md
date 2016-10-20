@@ -18,9 +18,7 @@ If you want to stabilize your FPS a bit more or just have more settings, downloa
 <p><a color="aqua" href="http://adf.ly/404181/optifine.net/adloadx.php?f=OptiFine_1.7.10_HD_D1.jar">Mid-End Computer</a></p>
 <p><a color="aqua" href="http://adf.ly/404181/optifine.net/adloadx?f=OptiFine_1.7.10_HD_U_D4.jar">High-End Computer</a></p>
 
-Current Dev-Version :     2.2.0
-
-Current GitHub-Version :  2.1.0
-
+Current Dev-Version :     2.2.0                                                                                                 
+Current GitHub-Version :  2.1.0                                                                                                 
 Current FTB-Version :     2.1.0
 
