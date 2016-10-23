@@ -16,7 +16,7 @@ This pack contains <a color="aqua" href="http://forum.industrial-craft.net/index
 If you want to stabilize your FPS a bit more or just have more settings, download Optifine:
 <p><a color="aqua" href="http://adf.ly/404181/optifine.net/adloadx.php?f=OptiFine_1.7.10_L_B6.jar">Low-End Computer</a></p>
 <p><a color="aqua" href="http://adf.ly/404181/optifine.net/adloadx.php?f=OptiFine_1.7.10_HD_D1.jar">Mid-End Computer</a></p>
-<p><a color="aqua" href="http://adf.ly/404181/optifine.net/adloadx?f=OptiFine_1.7.10_HD_U_D4.jar">High-End Computer</a></p>
+<p><a color="aqua" href="http://adf.ly/404181/optifine.net/adloadx?f=OptiFine_1.7.10_HD_U_D6.jar">High-End Computer</a></p>
                                                                                                
 GitHub-Version:  2.2.0_DEV                                                                                     
 FTB-Version:     2.1.0
