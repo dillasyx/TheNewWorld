@@ -5,10 +5,12 @@ b = mod changes, added or removed
 c = config or script changes
 
 
-Version 2.2.1:
+Version 2.3.0:
 
 - SCRIPT-CHANGES
 - HQM-CHANGES
+- MOD-CHANGE:
+  > ForgeMultipart | ADDED
 
 Version 2.2.0:
 
