@@ -10,8 +10,8 @@ next version ToDo:
   > Meteoric Iron Chunk --> Decomposer
 - MOD-CHANGE:
   > Galaxy Space Update
-  > FTBUtilities | REMOVED
-  > FTBLib | REMOVED
+  > FTBUtilities | REMOVED CLIENTSIDE
+  > FTBLib | REMOVED CLIENTSIDE
 - CONFIG-CHANGE:
   > FTB Guide
   
