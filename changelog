@@ -7,6 +7,14 @@ c = config or script changes
 
 Version 2.3.0:
 
+- CONFIG-CHANGE:
+  > Tardis Roundel RF per Tick
+  > AE2 doesn't use channels anymore
+- HQM-CHANGE:
+  > ME Controller changed to Fake ME Controller
+
+Version 2.3.0:
+
 - SCRIPT-CHANGES
 - HQM-CHANGES
 - CONFIG-CHANGES
