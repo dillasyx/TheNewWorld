@@ -14,7 +14,8 @@ Version 2.4.0:
   > AE2 doesn't use channels anymore
 - HQM-CHANGE:
   > ME Controller changed to Fake ME Controller
-
+- BUG-FIX:
+  > Crash, when clicking "STATISTICS"
 
 Version 2.3.0:
 
