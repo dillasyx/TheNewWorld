@@ -12,6 +12,7 @@ Version 2.4.0:
 - CONFIG-CHANGE:
   > Tardis Roundel RF per Tick
   > AE2 doesn't use channels anymore
+  > DraconicEvolution Version Checker disabled
 - HQM-CHANGE:
   > ME Controller changed to Fake ME Controller
 - BUG-FIX:
