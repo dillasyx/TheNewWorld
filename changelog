@@ -15,6 +15,7 @@ Version 2.4.0:
 - HQM-CHANGE:
   > ME Controller changed to Fake ME Controller
 
+
 Version 2.3.0:
 
 - SCRIPT-CHANGES
@@ -23,6 +24,7 @@ Version 2.3.0:
 - MOD-CHANGE:
   > ForgeMultipart | ADDED
   > bspkrs' Armor Status Hud | ADDED
+
 
 Version 2.2.0:
 
@@ -45,6 +47,7 @@ Version 2.2.0:
 - LAUNCHER-CHANGE:
   > PortalGun Link corrected
   > COFHTeam <> TeamCOFH corrected
+
 
 Version 2.1.0:
 
