@@ -9,7 +9,7 @@ It finally happened. The Third World War took place and our beloved green planet
 Somehow you managed to build a rocket, that carried you far enough to crash on the moon. Now you have to leave your home planet behind and explore the Space.
 If you are lucky, you will eventually find a planet to found a new civilisation on. But more important: Try to survive and don't loose your breath. 
 Have a look on TreeGrowingSimulator, Exnihilo and Minechem for the beginning.
-Galacticraft, MorePlanets and Extraplanets gives you later almost endless room to build your bases and to explore a lot of planets.
+Galacticraft, MorePlanets and GalaxySpace gives you later almost endless room to build your bases and to explore a lot of planets.
 
 This pack contains <a color="aqua" href="http://forum.industrial-craft.net/index.php?page=Thread&threadID=10820">Fastcraft</a>, by Player, enabled by default. Fastcraft enhances Minecraft with increased performance. Bug reports being made directly to Mod Authors should state Fastcraft is enabled.
 
