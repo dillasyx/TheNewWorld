@@ -19,6 +19,6 @@ If you want to stabilize your FPS a bit more or just have more settings, downloa
 <p><a color="aqua" href="http://adf.ly/404181/optifine.net/adloadx?f=OptiFine_1.7.10_HD_U_D6.jar">High-End Computer</a></p>
 WARNING: OPTIFINE CAN CAUSE GRAPHICAL BUGS!
                                                                                                
-GitHub-Version:  2.2.0_DEV(REMOVED)                                                                                     
+GitHub-Version:  2.2.0_DEV [CURRENTLY NO VERSION ON GITHUB ANYMORE]                                                                         
 FTB-Version:     2.5.0
 
