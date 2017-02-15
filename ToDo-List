@@ -13,13 +13,13 @@ next version ToDo:
 - start items duplication (sword, crook) fix
 - INpure Filter
 - planet description thermal suit needed hint
+- remove useless blocks
   
 ------------------------------------------------------------------------------------------------------------
 
-Maybe in some future updates:
+Maybe in a future hotfix update:
 
-- remove useless blocks
 - SSP rejoin bug (ModTweaker)
-- Matter Overdrive (Implementation)
+- Matter Overdrive (Implementation + GC Oxygen support)
 
 ------------------------------------------------------------------------------------------------------------
