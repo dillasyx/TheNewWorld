@@ -10,8 +10,11 @@ Version 2.5.1:
   > Galactic Sience Tweaks Modpack Version
   > SimplyJetpacks HUD location
   > Agricraft added mod farmlands to plan on
-  > Agricraft added mutation to get industrial hemp
-
+- SCRIPT-CHANGE:
+  > customRecipes
+  > Agricraft
+  
+  
 Version 2.5.0:
 - MOD-CHANGE:
   > ItemBlacklist | ADDED
