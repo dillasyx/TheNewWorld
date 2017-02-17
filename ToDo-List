@@ -2,23 +2,28 @@
 
 next version ToDo:
 
-- only one ingot (copper armor..., silver, lead, aluminium, nickel, electrum)
-- Minechem materials new mod
-- HQM Immersive Engineering
 - HQM planet description thermal suit needed hint
-- maybe disable waterwheel on some planets with no waterflow, too cold, too hot or other reasons (have to check)
 - hqm quest files in right folder
 - start items duplication (sword, crook) fix
 - INpure Filter
 - remove useless blocks
 - Alien Villager Shop price update
-  
+
+nidico100 working on:
+- only one ingot (..., silver, lead, aluminium, nickel, electrum)
+
+shorty181 working on:
+- Minechem materials new mod?!
+- HQM Immersive Engineering
+
+in discussion:
+- maybe disable waterwheel on some planets with no waterflow, too cold, too hot or other reasons
+- immersive engineering LV-(512RF/t), MV-(1024RF/t), HV-(4096RF/t) buff
+
 ------------------------------------------------------------------------------------------------------------
 
-Maybe in a future hotfix update:
+Maybe in a future update:
 
-- immersive engineering LV-(512RF/t), MV-(1024RF/t), HV-(4096RF/t) too low maybe LV-1k, MV-4k, HV-16k?!
-- SSP rejoin bug (ModTweaker)
 - Matter Overdrive (Implementation + GC Oxygen support)
 
 ------------------------------------------------------------------------------------------------------------
