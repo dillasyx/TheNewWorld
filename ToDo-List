@@ -10,7 +10,12 @@ next version ToDo:
 - Alien Villager Shop price update
 
 nidico100 working on:
-- only one ingot (..., silver, lead, aluminium, nickel, electrum)
+- only one ingot
+  finished:
+  > copper
+  > tin
+  > iron (dust + nuggets)
+  > gold (dust)
 
 shorty181 working on:
 - Minechem materials new mod
