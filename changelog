@@ -12,7 +12,14 @@ Version 2.5.1:
   > Agricraft added mod farmlands to plan on
 - SCRIPT-CHANGE:
   > customRecipes
+  > removedRecipes
+  > replacedRecipes
+  > minechem
   > Agricraft
+  > Loottable
+  > Ingots - splitted into every single metal
+- FIX:
+  > SSP rejoin bug
   
   
 Version 2.5.0:
