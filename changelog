@@ -5,7 +5,7 @@ b = mod changes, added or removed
 c = config or script changes
 
 
-Version 2.5.1:
+Version 3.0.0:
 
 - CONFIG-CHANGE:
   > Galactic Sience Tweaks Modpack Version
@@ -32,6 +32,8 @@ Version 2.5.1:
   > Electrum | ADDED    
 - FIX:
   > SSP rejoin bug
+- MAP-CHANGE:
+  > Shop prices changed.
   
   
 Version 2.5.0:
