@@ -12,24 +12,14 @@ Version 3.0.0:
   > SimplyJetpacks HUD location
   > Agricraft added mod farmlands to plan on
 - SCRIPT-CHANGE:
-  > Ingots | REMOVED
+  > Ingots
   > customRecipes
   > removedRecipes
   > replacedRecipes
   > hiddenItems
   > minechem
   > Agricraft
-  > Loottable | ADDED
-  > Silver | ADDED
-  > Gold | ADDED
-  > Iron | ADDED
-  > Tin | ADDED
-  > Copper | ADDED
-  > Lead | ADDED
-  > Nickel | ADDED
-  > Aluminum | ADDED
-  > Platinum | ADDED
-  > Electrum | ADDED    
+  > Loottable | ADDED 
 - FIX:
   > SSP rejoin bug
   > first join double questbook
