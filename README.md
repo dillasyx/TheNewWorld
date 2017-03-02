@@ -20,5 +20,5 @@ If you want to stabilize your FPS a bit more or just have more settings, downloa
 WARNING: OPTIFINE CAN CAUSE GRAPHICAL BUGS!
                                                                                                
 GitHub-Version:  2.2.0_DEV [CURRENTLY NO VERSION ON GITHUB ANYMORE]                                                                         
-FTB-Version:     2.5.0
+FTB-Version:     3.0.0
 
