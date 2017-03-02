@@ -19,6 +19,7 @@ Version 3.0.0:
   > SimplyJetpacks HUD location
   > Agricraft added mod farmlands to plan on
   > iChunUtil update message deactivated
+  > Armor Status HUD location
 - SCRIPT-CHANGE:
   > Ingots
   > customRecipes
@@ -35,7 +36,7 @@ Version 3.0.0:
   > SSP rejoin bug
   > first join double questbook
 - MAP-CHANGE:
-  > Shop prices changed
+  > Shop-Update
   
   
 Version 2.5.0:
