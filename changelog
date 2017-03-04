@@ -9,6 +9,10 @@ c = config or script changes
 
 Version 3.0.1:
 
+- CONFIG-CHANGE:
+  > Agricraft added mod farmlands to plan on
+- MOD-CHANGE:
+  > MorePlanets | UPDATED
 - SCRIPT-CHANGE:
   > Ingots
   > hiddenItems
