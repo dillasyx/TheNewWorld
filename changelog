@@ -10,16 +10,24 @@ c = config or script changes
 Version 4.0.0:
 
 - CONFIG-CHANGE:
-  > Agricraft added mod farmlands to plan on
+  > Agricraft added more mod farmlands to plant on
+  > Extra Utilities
 - MOD-CHANGE:
   > MorePlanets | UPDATED
+  > FTB Lib | READDED
+  > FTB Utilities | READDED
 - SCRIPT-CHANGE:
   > Ingots
   > hiddenItems
+  > Agricraft
+  > Minechem
+  > customRecipes
 - HQM:
   > Language
 - SERVER-CHANGE:
   > new Batchfile
+- MAP-CHANGE:
+  > remove The Deep Dark Portal
 
 
 Version 3.0.0:
@@ -32,7 +40,7 @@ Version 3.0.0:
 - CONFIG-CHANGE:
   > Galactic Sience Tweaks Modpack Version
   > SimplyJetpacks HUD location
-  > Agricraft added mod farmlands to plan on
+  > Agricraft added mod farmlands to plant on
   > iChunUtil update message deactivated
   > Armor Status HUD location
 - SCRIPT-CHANGE:
