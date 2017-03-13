@@ -17,6 +17,7 @@ Version 4.1.0:
   > PlayerAPI | REMOVED
 - SCRIPT-CHANGE:
   > Ingots
+  > Others
 - HQM:
 - FIX:
   > missing blocks on world creation
