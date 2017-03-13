@@ -7,6 +7,21 @@ b = mod changes, added or removed
 c = config or script changes
 
 
+Version 4.1.0:
+
+- CONFIG-CHANGE:
+  > Optifine
+  > WAWLA
+- MOD-CHANGE:
+  > Optifine | ADDED
+  > PlayerAPI | REMOVED
+- SCRIPT-CHANGE:
+  > Ingots
+- HQM:
+- FIX:
+  > missing blocks on world creation
+
+
 Version 4.0.0:
 
 - CONFIG-CHANGE:
