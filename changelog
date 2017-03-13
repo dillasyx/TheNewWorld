@@ -22,6 +22,7 @@ Version 4.1.0:
 - HQM:
 - FIX:
   > missing blocks on world creation
+  > cryogenic chamber not working
 
 
 Version 4.0.0:
