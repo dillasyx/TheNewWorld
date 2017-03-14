@@ -16,7 +16,6 @@ Version 4.1.0:
   > EnderIO
   > immibis
 - MOD-CHANGE:
-  > Optifine | ADDED
   > PlayerAPI | REMOVED
 - SCRIPT-CHANGE:
   > Ingots
@@ -30,6 +29,8 @@ Version 4.1.0:
 - FIX:
   > missing blocks on world creation
   > cryogenic chamber not working
+- LAUNCHER-CHANGE:
+  > Optifine new version
 
 
 Version 4.0.0:
