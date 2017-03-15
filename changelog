@@ -16,6 +16,9 @@ Version 4.1.0:
   > EnderIO
   > immibis
 - MOD-CHANGE:
+  > DecoCraft | UPDATED
+  > IronChest | REMOVED
+  > JABBA | REMOVED
   > PlayerAPI | REMOVED
 - SCRIPT-CHANGE:
   > Ingots
