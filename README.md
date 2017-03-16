@@ -17,7 +17,9 @@ If you want to stabilize your FPS a bit more or just have more settings, downloa
 <p><a color="aqua" href="http://adf.ly/404181/optifine.net/adloadx.php?f=OptiFine_1.7.10_L_B6.jar">Low-End Computer</a></p>
 <p><a color="aqua" href="http://adf.ly/404181/optifine.net/adloadx.php?f=OptiFine_1.7.10_HD_D1.jar">Mid-End Computer</a></p>
 <p><a color="aqua" href="http://adf.ly/404181/optifine.net/adloadx?f=OptiFine_1.7.10_HD_U_D7.jar">High-End Computer</a></p>
-WARNING: OPTIFINE CAN CAUSE GRAPHICAL BUGS! IT CAN BE, THAT YOU HAVE TO REMOVE FASTCRAFT, IF IT CRASHES!
+WARNING: 
+OPTIFINE CAN CAUSE GRAPHICAL BUGS! 
+IT CAN BE, THAT YOU HAVE TO REMOVE FASTCRAFT, IF IT CRASHES!
                                                                                                
 GitHub-Version:  2.2.0_DEV [CURRENTLY NO VERSION ON GITHUB ANYMORE]                                                                         
 FTB-Version:     4.0.0
