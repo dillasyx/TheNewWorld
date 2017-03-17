@@ -33,6 +33,8 @@ Version 4.1.0:
   > Others | REMOVED
   > replacedRecipes | REMOVED
 - HQM:
+  > Fixed some items, names and texts
+  > general lookover
 - FIX:
   > missing blocks on world creation
   > cryogenic chamber not working
