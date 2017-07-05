@@ -7,7 +7,14 @@ b = mod changes, added or removed
 c = config or script changes
 
 
-Version 4.1.0:
+Version 4.1.2:
+
+- SCRIPT-CHANGE:
+  > oredict
+  > customRecipes
+
+
+Version 4.1.1:
 
 - small bug fixes
 
