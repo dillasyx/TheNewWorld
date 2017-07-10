@@ -2,15 +2,27 @@
 
 next version ToDo:
 
-- antique atlas + signposts | discussion in progress
+- HungerOverhaul, The Spice of Life, UsefulFood | in preparation
 
 
 next Version done:
 
-Version 4.1.2:
+Version 4.2.0:
 
+- MOD-CHANGE:
+  > AppleCore | ADDED
+  > HungerOverhaul | ADDED
+  > The Spice of Life | ADDED
+  > UsefulFood | ADDED
+  > Galacticraft Core | UPDATED
+  > Galacticraft Planets | UPDATED
+  > Micdoodle Core | UPDATED
 - SCRIPT-CHANGE:
   > oredict
   > customRecipes
+- CONFIG-CHANGE:
+  > GalaxySpace
+  > ImmersiveEngineering
+
 
 ------------------------------------------------------------------------------------------------------------
