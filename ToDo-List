@@ -20,6 +20,8 @@ Version 4.2.0:
 - SCRIPT-CHANGE:
   > oredict
   > customRecipes
+  > removedRecipes
+  > hiddenItems
 - CONFIG-CHANGE:
   > GalaxySpace
   > ImmersiveEngineering
