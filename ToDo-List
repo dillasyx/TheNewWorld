@@ -2,31 +2,8 @@
 
 next version ToDo:
 
-- HungerOverhaul, The Spice of Life, UsefulFood | in preparation
-
 
 next Version done:
-
-Version 4.2.0:
-
-- MOD-CHANGE:
-  > AppleCore | ADDED
-  > HungerOverhaul | ADDED
-  > UsefulFood | ADDED
-  > StorageDrawers | ADDED
-  > Galacticraft Core | UPDATED
-  > Galacticraft Planets | UPDATED
-  > Micdoodle Core | UPDATED
-- SCRIPT-CHANGE:
-  > oredict
-  > customRecipes
-  > ingots
-  > removedRecipes
-  > hiddenItems
-- CONFIG-CHANGE:
-  > GalaxySpace
-  > ImmersiveEngineering
-  > HQM
 
 
 ------------------------------------------------------------------------------------------------------------
