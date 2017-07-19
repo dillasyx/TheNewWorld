@@ -8,6 +8,28 @@ c = config or script changes
 
 
 
+Version 4.2.0:
+
+- MOD-CHANGE:
+  > AppleCore | ADDED
+  > HungerOverhaul | ADDED
+  > UsefulFood | ADDED
+  > StorageDrawers | ADDED
+  > Galacticraft Core | UPDATED
+  > Galacticraft Planets | UPDATED
+  > Micdoodle Core | UPDATED
+- SCRIPT-CHANGE:
+  > oredict
+  > customRecipes
+  > ingots
+  > removedRecipes
+  > hiddenItems
+- CONFIG-CHANGE:
+  > GalaxySpace
+  > ImmersiveEngineering
+  > HQM
+  
+
 Version 4.1.1:
 
 - small bug fixes
