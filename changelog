@@ -14,7 +14,7 @@ Version 4.3.0:
   > JourneyMap | ADDED
   > MapWriter | REMOVED
 - SCRIPT-CHANGE:
-  > minechem
+  > ore_dict
   > removedRecipes
 - CONFIG-CHANGE:
   > HQM
