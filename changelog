@@ -15,6 +15,7 @@ Version 4.3.0:
   > MapWriter | REMOVED
 - SCRIPT-CHANGE:
   > ore_dict
+  > customRecipes
   > removedRecipes
 - CONFIG-CHANGE:
   > HQM
