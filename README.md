@@ -20,7 +20,6 @@ If you want to stabilize your FPS a bit more or just have more settings, downloa
 WARNING: 
 OPTIFINE CAN CAUSE GRAPHICAL BUGS! 
 IT CAN BE, THAT YOU HAVE TO REMOVE FASTCRAFT, IF IT CRASHES!
-                                                                                               
-GitHub-Version:  2.2.0_DEV [CURRENTLY NO VERSION ON GITHUB ANYMORE]                                                                         
-FTB-Version:     4.0.0
+                                                                                                                                                                      
+FTB-Version:     4.3.0
 
