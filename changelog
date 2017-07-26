@@ -8,9 +8,22 @@ c = config or script changes
 
 
 
+Version 4.3.0:
+
+- MOD-CHANGE:
+  > JourneyMap | ADDED
+  > MapWriter | REMOVED
+- SCRIPT-CHANGE:
+  > minechem
+  > removedRecipes
+- CONFIG-CHANGE:
+  > HQM
+
+
 Version 4.2.1:
 
-- HQM, NEI, etc. Bugfixes
+- CONFIG-CHANGE:
+  > HQM
   
   
 Version 4.2.0:
