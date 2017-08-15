@@ -13,6 +13,7 @@ Version 4.3.0:
 - MOD-CHANGE:
   > JourneyMap | ADDED
   > minimapsync | ADDED
+  > TheNewWorld Tweaks | ADDED
   > MapWriter | REMOVED
 - SCRIPT-CHANGE:
   > ore_dict
