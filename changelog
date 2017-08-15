@@ -18,10 +18,14 @@ Version 4.3.0:
   > ore_dict
   > customRecipes
   > removedRecipes
+  > hiddenItems
+  > minechem
 - CONFIG-CHANGE:
   > HQM
   > malisisdoors
   > ArmorStatusHUD
+  > Galacicraft Core
+  > JourneyMap
 
 
 Version 4.2.1:
