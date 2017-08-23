@@ -19,6 +19,7 @@ Version 4.4.0:
   > removedRecipes
   > hiddenItems
   > minechem
+  > ingots
 - CONFIG-CHANGE:
   > EnchantingPlus
   > OpenBlocks
