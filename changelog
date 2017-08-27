@@ -10,6 +10,8 @@ c = config or script changes
 Version 5.0.0:
 
 - SCRIPT-CHANGE:
+  > removedRecipes
+  > hiddenItems
   > customRecipes
 - MAP-CHANGE:
   > The Last Millenium - Doctors Diary
